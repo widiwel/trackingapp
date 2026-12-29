@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#2F4156">
+<meta name="theme-color" content="#1F2A44">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -11,22 +11,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Scheherazade+New:wght@400;700&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
 <style>
-/* Palette: navy #2F4156 · teal #567C8D · sky blue #C8D9E6 · beige #F5EFEB · white #FFFFFF */
+/* Palette: navy #1F2A44 · warm beige #E8DCC8 · soft gold #C6A75E */
 :root{
-  --navy:#2F4156; --teal:#567C8D; --sky:#C8D9E6; --beige:#F5EFEB;
-  --bg:var(--beige); --card:#FFFFFF; --fg:#24344A; --muted:#5F6F7D; --line:#E3E1E0;
-  --accent:var(--navy); --fill:var(--teal); --on-accent:#FFFFFF; --accent-soft:#E1EAF1; --sand:var(--teal); --sand-ink:#476C7D; --warn:#B0483F;
+  --navy:#1F2A44; --beige:#E8DCC8; --gold:#C6A75E; --home-on:var(--gold);
+  --bg:#F6F0E6; --card:#FFFDF9; --fg:#1F2A44; --muted:#6B6A6C; --line:var(--beige);
+  --accent:var(--navy); --fill:var(--gold); --on-accent:#FBF6EC; --accent-soft:var(--beige); --sand:var(--gold); --sand-ink:#7D621F; --warn:#A63D2F;
   --title:var(--navy);
   --f:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-ar:"Scheherazade New","Amiri","Traditional Arabic",serif;
   --ar-size:1.9rem;
-  --h0:#F1EBE7; --h1:#E1EAF1; --h2:#C8D9E6; --h3:#567C8D; --h4:#2F4156;
+  --h0:#F6F0E6; --h1:#E8DCC8; --h2:#DAC592; --h3:#C6A75E; --h4:#1F2A44;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#1A2533; --card:#243244; --fg:#F5EFEB; --muted:#A9B9C6; --line:#364A5F;
-  --accent:#C8D9E6; --fill:#6B93A6; --on-accent:#1A2533; --accent-soft:#33475B; --sand:#C8D9E6; --sand-ink:#A5C3D3; --warn:#F0A096; color-scheme:dark;
-  --title:#F5EFEB;
-  --h0:#2C3C50; --h1:#36506A; --h2:#446579; --h3:#567C8D; --h4:#C8D9E6;}}
+  --bg:#141C2F; --card:#1F2A44; --fg:#F3EADB; --muted:#B9B3A8; --line:#36425F; --home-on:var(--beige);
+  --accent:var(--gold); --fill:var(--gold); --on-accent:#1F2A44; --accent-soft:#33405E; --sand:var(--gold); --sand-ink:#DCC48C; --warn:#F0A096; color-scheme:dark;
+  --title:#F3EADB;
+  --h0:#2A3654; --h1:#4B4A50; --h2:#74664A; --h3:#C6A75E; --h4:#E8DCC8;}}
 *{box-sizing:border-box}
 html,body,button,a,input,select,textarea,label,[role=checkbox]{touch-action:manipulation}
 @media (pointer:coarse){input,select,textarea{font-size:16px!important}}
@@ -81,7 +81,7 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 .chk li+li{border-top:1px solid var(--line)}
 .chk button{width:100%;display:flex;align-items:center;gap:12px;border:0;background:none;padding:12px 2px;text-align:left}
 .box{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;font-size:.95rem;color:transparent;transition:.15s}
-.chk button[aria-pressed="true"] .box{background:var(--fill);border-color:var(--fill);color:#fff}
+.chk button[aria-pressed="true"] .box{background:var(--fill);border-color:var(--fill);color:var(--navy)}
 .chk .nm{flex:1;font-weight:500}
 .chk button[aria-pressed="true"] .nm{color:var(--muted)}
 .tag{font-size:.64rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border-radius:6px;padding:2px 7px;white-space:nowrap}
@@ -104,7 +104,7 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 .grid .wd{font-size:.7rem;text-align:center;color:var(--muted);font-weight:700;padding-bottom:2px}
 .grid .c{aspect-ratio:1;border-radius:11px;border:0;background:var(--h0);font-size:.86rem;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;color:var(--fg)}
 .grid .c.l1{background:var(--h1)} .grid .c.l2{background:var(--h2)}
-.grid .c.l3{background:var(--h3);color:#fff} .grid .c.l4{background:var(--h4);color:var(--on-accent)}
+.grid .c.l3{background:var(--h3);color:var(--navy)} .grid .c.l4{background:var(--h4);color:var(--on-accent)}
 .grid .c.fut{opacity:.35}
 .grid .c.today{outline:2px solid var(--sand-ink);outline-offset:1px}
 .grid .c .dot{width:5px;height:5px;border-radius:50%;background:var(--warn);margin-top:2px}
@@ -152,7 +152,7 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 .chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 13px;font-size:.85rem;font-weight:600}
 .chips button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .chips select{flex:none;width:auto;font:inherit;font-size:.85rem;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
-.chips #addDua{background:var(--sky);border-color:var(--sky);color:var(--navy);font-weight:800}
+.chips #addDua{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:800}
 .ar-in{font-family:var(--f-ar);font-size:1.35rem;line-height:1.9}
 .presets button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-style:normal}
 .doa .acts{display:flex;gap:6px;flex:none}
@@ -161,7 +161,7 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 body.no-lat .lat,body.no-tr .tr{display:none}
 
 dialog{border:0;border-radius:20px;padding:0;width:min(560px,94vw);max-height:88vh;background:var(--card);color:var(--fg)}
-dialog::backdrop{background:rgba(26,37,51,.5)}
+dialog::backdrop{background:rgba(20,28,47,.5)}
 .dlg{padding:18px}
 .dlg h2.t{font-weight:800;margin:0 0 4px;font-size:1.3rem;letter-spacing:-.01em}
 .dlg h2.t:focus{outline:none}
@@ -173,9 +173,9 @@ dialog::backdrop{background:rgba(26,37,51,.5)}
 #itemEditor .itm input{flex:1 1 100%;padding:8px 10px}
 #itemEditor .itm select{flex:1;max-width:none}
 /* ===== nav / home / planner ===== */
-nav.tabs button.home .hb{width:46px;height:46px;margin-top:-18px;border-radius:16px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;box-shadow:0 4px 14px rgba(47,65,86,.28)}
+nav.tabs button.home .hb{width:46px;height:46px;margin-top:-18px;border-radius:16px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;box-shadow:0 4px 14px rgba(31,42,68,.28)}
 nav.tabs button.home .hb svg{width:24px;height:24px}
-nav.tabs button.home.on .hb{background:var(--teal);color:#FFFFFF}
+nav.tabs button.home.on .hb{background:var(--home-on);color:var(--navy)}
 .subnav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin:2px 0 14px}
 .subnav button{border:0;background:none;border-radius:10px;padding:8px 0;font-weight:700;font-size:.88rem;color:var(--muted)}
 .subnav button.on{background:var(--accent);color:var(--on-accent)}
@@ -202,7 +202,7 @@ nav.tabs button.home.on .hb{background:var(--teal);color:#FFFFFF}
 .task{display:flex;align-items:center;gap:12px;padding:10px 2px}
 .task + .task{border-top:1px solid var(--line)}
 .task .box{cursor:pointer}
-.task[data-done="1"] .box{background:var(--fill);border-color:var(--fill);color:#fff}
+.task[data-done="1"] .box{background:var(--fill);border-color:var(--fill);color:var(--navy)}
 .task .tt{flex:1;min-width:0;border:0;background:none;text-align:left;padding:0}
 .task .tt b{display:block;font-weight:500;overflow:hidden;text-overflow:ellipsis}
 .task[data-done="1"] .tt b{text-decoration:line-through;color:var(--muted)}
@@ -218,7 +218,7 @@ nav.tabs button.home.on .hb{background:var(--teal);color:#FFFFFF}
 .habit .hn b{display:block;font-weight:600}
 .habit .hn span{display:block;font-size:.76rem;color:var(--muted);font-style:italic}
 .habit .box{width:30px;height:30px;cursor:pointer}
-.habit[data-done="1"] .box{background:var(--fill);border-color:var(--fill);color:#fff}
+.habit[data-done="1"] .box{background:var(--fill);border-color:var(--fill);color:var(--navy)}
 .journal{width:100%;min-height:120px;font:inherit;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--fg);resize:vertical;line-height:1.55}
 .saved{font-size:.75rem;color:var(--muted);font-style:italic;text-align:right;margin-top:4px;min-height:1em}
 details.up summary{cursor:pointer;font-size:.85rem;color:var(--muted);font-style:italic;padding:6px 2px}
@@ -303,7 +303,7 @@ dialog.tall{max-height:94vh}
 .tx .mid span{display:block;font-size:.78rem;color:var(--muted);font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tx .amt{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .fab{position:fixed;right:max(18px,calc(50% - 302px));bottom:calc(88px + env(safe-area-inset-bottom,0px));z-index:15;width:58px;height:58px;border-radius:20px;border:0;
-  background:var(--accent);color:var(--on-accent);font-size:1.9rem;font-weight:500;line-height:1;box-shadow:0 6px 18px rgba(47,65,86,.3)}
+  background:var(--accent);color:var(--on-accent);font-size:1.9rem;font-weight:500;line-height:1;box-shadow:0 6px 18px rgba(31,42,68,.3)}
 .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;margin-top:8px}
 .seg button{border:0;background:none;border-radius:9px;padding:8px 0;font-weight:700;font-size:.88rem;color:var(--muted)}
 .seg button.on{background:var(--card);color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
@@ -619,7 +619,7 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
 
 <dialog id="dSettings"><div class="dlg">
   <h2 class="t" tabindex="-1" autofocus>Pengaturan</h2>
-  <p class="small muted" style="margin:0"><em>Versi 1.2</em></p>
+  <p class="small muted" style="margin:0"><em>Versi 1.3</em></p>
 
   <h2 class="sec">Sinkronisasi Google Sheets</h2>
   <p class="small muted" style="margin-top:0"><em>Tempel URL Web App dari Apps Script dan kunci rahasia yang sama dengan <code>KUNCI</code>. Lakukan di setiap perangkat.</em></p>
@@ -1235,7 +1235,7 @@ document.addEventListener("visibilitychange",()=>{ if(!document.hidden){ render(
 /* ===== MONEY =====
    Pockets & categories live in S.money (synced as a whole).
    Each transaction is its own synced field "tx_<id>", so entries made on two devices never overwrite each other. */
-const PCOL=["var(--title)","#567C8D","#9DBACB","#C9A78F","#8A93A8","#B0786B"];
+const PCOL=["var(--title)","#C6A75E","#7C88A6","#A9825A","#CDB994","#9A6A5A"];
 let mMon=new Date(today().getFullYear(),today().getMonth(),1);
 let hideAmt=pref.get("hideAmt")==="1";
 const parseAmt=s=>Number(String(s||"").replace(/[^0-9]/g,""))||0;
