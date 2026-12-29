@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#C94E4E">
+<meta name="theme-color" content="#2F4156">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -11,22 +11,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Scheherazade+New:wght@400;700&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
 <style>
-/* Palette: mint #B7DABB · lemon #F8FCAC · maroon #4A1414 · red #C94E4E */
+/* Palette: navy #2F4156 · teal #567C8D · sky blue #C8D9E6 · beige #F5EFEB · white #FFFFFF */
 :root{
-  --mint:#B7DABB; --lemon:#F8FCAC; --maroon:#4A1414; --redc:#C94E4E; --blush:#F6D4D0; --rose:#C94E4E;
-  --bg:#FBFDE0; --card:#FFFFF6; --fg:#3A1212; --muted:#7A5A55; --line:#E9EDC2;
-  --accent:#C94E4E; --fill:#7FB886; --on-accent:#FFFFF6; --accent-soft:#E3F1E2; --sand:var(--mint); --sand-ink:#9C3B3B; --warn:#B33A3A;
-  --title:var(--maroon);
+  --navy:#2F4156; --teal:#567C8D; --sky:#C8D9E6; --beige:#F5EFEB;
+  --bg:var(--beige); --card:#FFFFFF; --fg:#24344A; --muted:#5F6F7D; --line:#E3E1E0;
+  --accent:var(--navy); --fill:var(--teal); --on-accent:#FFFFFF; --accent-soft:#E1EAF1; --sand:var(--teal); --sand-ink:#476C7D; --warn:#B0483F;
+  --title:var(--navy);
   --f:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-ar:"Scheherazade New","Amiri","Traditional Arabic",serif;
   --ar-size:1.9rem;
-  --h0:#EEF1CB; --h1:#D6EBD3; --h2:#B7DABB; --h3:#7FB886; --h4:#4E8F5A;
+  --h0:#F1EBE7; --h1:#E1EAF1; --h2:#C8D9E6; --h3:#567C8D; --h4:#2F4156;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#2A0F0F; --card:#361616; --fg:#F8FCAC; --muted:#C9B3A6; --line:#4B2323;
-  --accent:#E8807C; --fill:#8FC496; --on-accent:#2A0F0F; --accent-soft:#3E2A22; --sand:#B7DABB; --sand-ink:#B7DABB; --warn:#F09A8E; color-scheme:dark;
-  --title:#F8FCAC;
-  --h0:#3A1C1A; --h1:#3B4A33; --h2:#5E8562; --h3:#8FC496; --h4:#B7DABB;}}
+  --bg:#1A2533; --card:#243244; --fg:#F5EFEB; --muted:#A9B9C6; --line:#364A5F;
+  --accent:#C8D9E6; --fill:#6B93A6; --on-accent:#1A2533; --accent-soft:#33475B; --sand:#C8D9E6; --sand-ink:#A5C3D3; --warn:#F0A096; color-scheme:dark;
+  --title:#F5EFEB;
+  --h0:#2C3C50; --h1:#36506A; --h2:#446579; --h3:#567C8D; --h4:#C8D9E6;}}
 *{box-sizing:border-box}
 html,body,button,a,input,select,textarea,label,[role=checkbox]{touch-action:manipulation}
 @media (pointer:coarse){input,select,textarea{font-size:16px!important}}
@@ -87,7 +87,7 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 .tag{font-size:.64rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border-radius:6px;padding:2px 7px;white-space:nowrap}
 .tag.fard{background:var(--accent);color:var(--on-accent)}
 .tag.sunnah{background:var(--accent-soft);color:var(--accent)}
-.tag.other{border:1px solid var(--blush);color:var(--sand-ink);background:color-mix(in srgb,var(--blush) 40%,transparent)}
+.tag.other{border:1px solid var(--line);color:var(--sand-ink);background:var(--bg)}
 
 .tq{display:flex;align-items:center;gap:10px;padding:11px 0}
 .tq+.tq{border-top:1px solid var(--line)}
@@ -145,14 +145,14 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 .ar{font-family:var(--f-ar);font-size:var(--ar-size);line-height:2.1;direction:rtl;text-align:right;margin:.6rem 0}
 .lat{font-style:italic;font-size:.93rem;margin:.25rem 0}
 .tr{color:var(--muted);font-size:.93rem;margin:.4rem 0 0}
-.tr::before{content:"Meaning · ";font-weight:700;color:var(--sand-ink);font-size:.78rem}
+.tr::before{content:"Arti · ";font-weight:700;color:var(--sand-ink);font-size:.78rem}
 .src{font-size:.78rem;color:var(--sand-ink);margin-top:10px;font-style:italic}
 .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 10px;align-items:center}
 .chips::-webkit-scrollbar{display:none}
 .chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 13px;font-size:.85rem;font-weight:600}
 .chips button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .chips select{flex:none;width:auto;font:inherit;font-size:.85rem;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
-.chips #addDua{background:var(--mint);border-color:var(--mint);color:#4A1414;font-weight:800}
+.chips #addDua{background:var(--sky);border-color:var(--sky);color:var(--navy);font-weight:800}
 .ar-in{font-family:var(--f-ar);font-size:1.35rem;line-height:1.9}
 .presets button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-style:normal}
 .doa .acts{display:flex;gap:6px;flex:none}
@@ -161,7 +161,7 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 body.no-lat .lat,body.no-tr .tr{display:none}
 
 dialog{border:0;border-radius:20px;padding:0;width:min(560px,94vw);max-height:88vh;background:var(--card);color:var(--fg)}
-dialog::backdrop{background:rgba(47,59,48,.42)}
+dialog::backdrop{background:rgba(26,37,51,.5)}
 .dlg{padding:18px}
 .dlg h2.t{font-weight:800;margin:0 0 4px;font-size:1.3rem;letter-spacing:-.01em}
 .dlg h2.t:focus{outline:none}
@@ -173,9 +173,9 @@ dialog::backdrop{background:rgba(47,59,48,.42)}
 #itemEditor .itm input{flex:1 1 100%;padding:8px 10px}
 #itemEditor .itm select{flex:1;max-width:none}
 /* ===== nav / home / planner ===== */
-nav.tabs button.home .hb{width:46px;height:46px;margin-top:-18px;border-radius:16px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;box-shadow:0 4px 14px rgba(60,77,62,.28)}
+nav.tabs button.home .hb{width:46px;height:46px;margin-top:-18px;border-radius:16px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;box-shadow:0 4px 14px rgba(47,65,86,.28)}
 nav.tabs button.home .hb svg{width:24px;height:24px}
-nav.tabs button.home.on .hb{background:var(--maroon);color:#F8FCAC}
+nav.tabs button.home.on .hb{background:var(--teal);color:#FFFFFF}
 .subnav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin:2px 0 14px}
 .subnav button{border:0;background:none;border-radius:10px;padding:8px 0;font-weight:700;font-size:.88rem;color:var(--muted)}
 .subnav button.on{background:var(--accent);color:var(--on-accent)}
@@ -303,7 +303,7 @@ dialog.tall{max-height:94vh}
 .tx .mid span{display:block;font-size:.78rem;color:var(--muted);font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tx .amt{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
 .fab{position:fixed;right:max(18px,calc(50% - 302px));bottom:calc(88px + env(safe-area-inset-bottom,0px));z-index:15;width:58px;height:58px;border-radius:20px;border:0;
-  background:var(--accent);color:var(--on-accent);font-size:1.9rem;font-weight:500;line-height:1;box-shadow:0 6px 18px rgba(60,77,62,.3)}
+  background:var(--accent);color:var(--on-accent);font-size:1.9rem;font-weight:500;line-height:1;box-shadow:0 6px 18px rgba(47,65,86,.3)}
 .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;margin-top:8px}
 .seg button{border:0;background:none;border-radius:9px;padding:8px 0;font-weight:700;font-size:.88rem;color:var(--muted)}
 .seg button.on{background:var(--card);color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
@@ -331,7 +331,7 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
   </header>
   <div id="storeWarn" class="warnbar" hidden>Browser ini memblokir penyimpanan — catatanmu akan hilang saat halaman ditutup.</div>
 
-  <div class="subnav" id="ibNav" hidden style="grid-template-columns:1fr 1fr"><button data-s="track" class="on">Pelacak</button><button data-s="doa">Doa &amp; Catatan</button></div>
+  <div class="subnav" id="ibNav" hidden style="grid-template-columns:1fr 1fr"><button data-s="track" class="on">Kalender</button><button data-s="doa">Doa &amp; Catatan</button></div>
 
   <!-- HOME -->
   <section class="view on" id="v-home">
@@ -412,7 +412,7 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
       <div class="stat"><b id="stPct">0%</b><span>rata-rata bulan ini</span></div>
     </div>
     <div class="card bars" id="perItem"></div>
-    <p class="small muted"><em>Ketuk tanggal untuk membukanya. Titik oranye = ada sholat wajib yang belum dicatat.</em></p>
+    <p class="small muted"><em>Ketuk tanggal untuk membukanya. Titik merah = ada sholat wajib yang belum dicatat.</em></p>
   </section>
 
   <!-- MONEY -->
@@ -445,7 +445,7 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
     <div id="tgList"></div>
     <div id="saveGoals"></div>
     <button class="btn block" id="addTarget">+ Target baru</button>
-    <p class="small muted"><em>Target adalah jumlah yang ingin kamu capai dalam rentang waktu tertentu — halaman Al-Qur'an, hari puasa sunnah, kali sedekah, atau juz hafalan. Catat jumlah harianmu di Ibadah › Pelacak, nanti sisa dan kebutuhan per harinya dihitung otomatis. Target tabungan diambil dari kantong di Keuangan.</em></p>
+    <p class="small muted"><em>Target adalah jumlah yang ingin kamu capai dalam rentang waktu tertentu — halaman Al-Qur'an, hari puasa sunnah, kali sedekah, atau juz hafalan. Catat jumlah harianmu di Ibadah › Kalender, nanti sisa dan kebutuhan per harinya dihitung otomatis. Target tabungan diambil dari kantong di Keuangan.</em></p>
   </section>
 
   <!-- DUAS & NOTES -->
@@ -619,7 +619,7 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
 
 <dialog id="dSettings"><div class="dlg">
   <h2 class="t" tabindex="-1" autofocus>Pengaturan</h2>
-  <p class="small muted" style="margin:0"><em>Versi 1.1</em></p>
+  <p class="small muted" style="margin:0"><em>Versi 1.2</em></p>
 
   <h2 class="sec">Sinkronisasi Google Sheets</h2>
   <p class="small muted" style="margin-top:0"><em>Tempel URL Web App dari Apps Script dan kunci rahasia yang sama dengan <code>KUNCI</code>. Lakukan di setiap perangkat.</em></p>
@@ -1235,7 +1235,7 @@ document.addEventListener("visibilitychange",()=>{ if(!document.hidden){ render(
 /* ===== MONEY =====
    Pockets & categories live in S.money (synced as a whole).
    Each transaction is its own synced field "tx_<id>", so entries made on two devices never overwrite each other. */
-const PCOL=["#C94E4E","#7FB886","#4A1414","#E0A458","#B7DABB","#8C7AA8"];
+const PCOL=["var(--title)","#567C8D","#9DBACB","#C9A78F","#8A93A8","#B0786B"];
 let mMon=new Date(today().getFullYear(),today().getMonth(),1);
 let hideAmt=pref.get("hideAmt")==="1";
 const parseAmt=s=>Number(String(s||"").replace(/[^0-9]/g,""))||0;
