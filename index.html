@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#C94E4E">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -327,31 +327,31 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
   <header class="app">
     <div class="brand"><h1 id="appName"></h1></div>
     <button class="sync-chip" id="syncChip" hidden></button>
-    <button class="icon-btn" id="openSettings" aria-label="Settings">⚙︎</button>
+    <button class="icon-btn" id="openSettings" aria-label="Pengaturan">⚙︎</button>
   </header>
-  <div id="storeWarn" class="warnbar" hidden>This browser blocks storage — your entries will be lost when you close the page.</div>
+  <div id="storeWarn" class="warnbar" hidden>Browser ini memblokir penyimpanan — catatanmu akan hilang saat halaman ditutup.</div>
 
-  <div class="subnav" id="ibNav" hidden style="grid-template-columns:1fr 1fr"><button data-s="track" class="on">Tracker</button><button data-s="doa">Duas &amp; Notes</button></div>
+  <div class="subnav" id="ibNav" hidden style="grid-template-columns:1fr 1fr"><button data-s="track" class="on">Pelacak</button><button data-s="doa">Doa &amp; Catatan</button></div>
 
   <!-- HOME -->
   <section class="view on" id="v-home">
     <div class="hello"><b id="hiLine">Assalamu'alaikum</b><span id="hiDate"></span></div>
     <div class="card hcard" data-go="ibadah">
-      <div class="hh"><h3>Ibadah today</h3><span class="go">open ›</span></div>
+      <div class="hh"><h3>Ibadah hari ini</h3><span class="go">buka ›</span></div>
       <div class="hrow"><span class="num" id="hIb">0/0</span><span class="sub" id="hIbSub"></span></div>
       <div class="progress" style="margin-top:8px"><i id="hIbBar" style="width:0"></i></div>
     </div>
     <div class="card hcard" data-go="planner">
-      <div class="hh"><h3>Planner</h3><span class="go" id="hPlSub">open ›</span></div>
+      <div class="hh"><h3>Rencana</h3><span class="go" id="hPlSub">buka ›</span></div>
       <div id="hTasks"></div>
     </div>
     <div class="card hcard" data-go="money">
-      <div class="hh"><h3>Money</h3><span class="go">open ›</span></div>
-      <div class="hrow"><span class="num" id="hBal">Rp 0</span><span class="sub">in all pockets</span></div>
-      <div class="mini3"><div><span>Spent today</span><b class="neg" id="hToday">Rp 0</b></div><div><span>Spent this month</span><b class="neg" id="hMonth">Rp 0</b></div><div><span>Income this month</span><b class="pos" id="hInc">Rp 0</b></div></div>
+      <div class="hh"><h3>Keuangan</h3><span class="go">buka ›</span></div>
+      <div class="hrow"><span class="num" id="hBal">Rp 0</span><span class="sub">di semua kantong</span></div>
+      <div class="mini3"><div><span>Keluar hari ini</span><b class="neg" id="hToday">Rp 0</b></div><div><span>Keluar bulan ini</span><b class="neg" id="hMonth">Rp 0</b></div><div><span>Masuk bulan ini</span><b class="pos" id="hInc">Rp 0</b></div></div>
     </div>
     <div class="card hcard" data-go="goals">
-      <div class="hh"><h3>Goals</h3><span class="go">open ›</span></div>
+      <div class="hh"><h3>Target</h3><span class="go">buka ›</span></div>
       <div id="hGoals"></div>
     </div>
     <p class="quote" id="hQuote"></p>
@@ -360,291 +360,291 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
   <!-- PLANNER -->
   <section class="view" id="v-planner">
     <div class="datenav">
-      <button class="navbtn" id="plPrev" aria-label="Previous day">‹</button>
+      <button class="navbtn" id="plPrev" aria-label="Hari sebelumnya">‹</button>
       <div class="mid"><div class="d" id="plDate"></div><div class="h" id="plHijri"></div></div>
-      <button class="navbtn" id="plNext" aria-label="Next day">›</button>
+      <button class="navbtn" id="plNext" aria-label="Hari berikutnya">›</button>
     </div>
-    <button class="todaybtn" id="plToday" hidden>Back to today</button>
-    <div class="sec-row" style="margin-top:4px"><h2 class="sec">To-do</h2></div>
+    <button class="todaybtn" id="plToday" hidden>Kembali ke hari ini</button>
+    <div class="sec-row" style="margin-top:4px"><h2 class="sec">Tugas</h2></div>
     <div class="card" style="padding:6px 14px">
-      <div class="addrow"><input id="taskInput" placeholder="Add a task for this day…" autocomplete="off"><button id="taskAdd" aria-label="Add task">+</button></div>
+      <div class="addrow"><input id="taskInput" placeholder="Tambah tugas di tanggal ini…" autocomplete="off"><button id="taskAdd" aria-label="Tambah tugas">+</button></div>
       <div id="taskList"></div>
       <details class="up" id="upWrap"><summary id="upSum"></summary><div id="upList"></div></details>
     </div>
-    <div class="sec-row"><h2 class="sec">Habits</h2><button class="mini" id="manageHabits">Manage</button></div>
+    <div class="sec-row"><h2 class="sec">Kebiasaan</h2><button class="mini" id="manageHabits">Atur</button></div>
     <div class="card" style="padding:4px 14px" id="habitList"></div>
-    <div class="sec-row"><h2 class="sec">Journal <i>· a few lines for today</i></h2></div>
-    <textarea class="journal" id="journal" placeholder="What went well? What are you grateful for?"></textarea>
+    <div class="sec-row"><h2 class="sec">Jurnal <i>· beberapa baris saja</i></h2></div>
+    <textarea class="journal" id="journal" placeholder="Apa yang berjalan baik? Apa yang kamu syukuri?"></textarea>
     <div class="saved" id="jSaved"></div>
   </section>
 
   <!-- IBADAH · TRACKER (calendar + selected day) -->
   <section class="view" id="v-track">
     <div class="calhead">
-      <button class="navbtn" id="prevMonth" aria-label="Previous month">‹</button>
+      <button class="navbtn" id="prevMonth" aria-label="Bulan sebelumnya">‹</button>
       <div class="t" id="mLabel"></div>
-      <button class="navbtn" id="nextMonth" aria-label="Next month">›</button>
+      <button class="navbtn" id="nextMonth" aria-label="Bulan berikutnya">›</button>
     </div>
     <div class="card" style="padding:12px">
       <div class="grid" id="calGrid"></div>
-      <div class="legend"><em>Less</em> <i style="background:var(--h0)"></i><i style="background:var(--h1)"></i><i style="background:var(--h2)"></i><i style="background:var(--h3)"></i><i style="background:var(--h4)"></i> <em>Complete</em></div>
+      <div class="legend"><em>Sedikit</em> <i style="background:var(--h0)"></i><i style="background:var(--h1)"></i><i style="background:var(--h2)"></i><i style="background:var(--h3)"></i><i style="background:var(--h4)"></i> <em>Lengkap</em></div>
     </div>
     <div class="card daycard" id="dayCard">
       <div class="dayhead">
-        <button class="navbtn sm" id="prevDay" aria-label="Previous day">‹</button>
+        <button class="navbtn sm" id="prevDay" aria-label="Hari sebelumnya">‹</button>
         <div class="mid"><div class="d" id="dLabel"></div><div class="h" id="hLabel"></div></div>
-        <button class="navbtn sm" id="nextDay" aria-label="Next day">›</button>
+        <button class="navbtn sm" id="nextDay" aria-label="Hari berikutnya">›</button>
       </div>
-      <button class="todaybtn" id="goToday" hidden>Back to today</button>
-      <div class="prow" style="margin-top:6px"><span class="muted small"><em>Logged</em></span><span><b id="pCount">0</b> <span class="muted" id="pTotal">/ 0</span></span></div>
+      <button class="todaybtn" id="goToday" hidden>Kembali ke hari ini</button>
+      <div class="prow" style="margin-top:6px"><span class="muted small"><em>Tercatat</em></span><span><b id="pCount">0</b> <span class="muted" id="pTotal">/ 0</span></span></div>
       <div class="progress"><i id="pBar" style="width:0"></i></div>
     </div>
-    <div class="sec-row"><h2 class="sec">Daily practices</h2><button class="mini" id="editPractices">✎ Edit list</button></div>
+    <div class="sec-row"><h2 class="sec">Amalan harian</h2><button class="mini" id="editPractices">✎ Ubah daftar</button></div>
     <div class="card" style="padding:6px 14px"><ul class="chk" id="chkList"></ul></div>
     <div id="tqWrap">
-      <h2 class="sec">Goals <i>· progress this day</i></h2>
+      <h2 class="sec">Target <i>· progres di tanggal ini</i></h2>
       <div class="card" style="padding:6px 14px" id="tqList"></div>
     </div>
-    <h2 class="sec">This month</h2>
+    <h2 class="sec">Bulan ini</h2>
     <div class="stats">
-      <div class="stat"><b id="stStreak">0</b><span>day streak, all fard done</span></div>
-      <div class="stat"><b id="stFull">0</b><span>perfect days this month</span></div>
-      <div class="stat"><b id="stPct">0%</b><span>monthly average</span></div>
+      <div class="stat"><b id="stStreak">0</b><span>hari berturut-turut, wajib lengkap</span></div>
+      <div class="stat"><b id="stFull">0</b><span>hari lengkap bulan ini</span></div>
+      <div class="stat"><b id="stPct">0%</b><span>rata-rata bulan ini</span></div>
     </div>
     <div class="card bars" id="perItem"></div>
-    <p class="small muted"><em>Tap a date to open it. Orange dot = a fard prayer wasn't logged.</em></p>
+    <p class="small muted"><em>Ketuk tanggal untuk membukanya. Titik oranye = ada sholat wajib yang belum dicatat.</em></p>
   </section>
 
   <!-- MONEY -->
   <section class="view" id="v-money">
     <div class="calhead">
-      <button class="navbtn" id="mPrev" aria-label="Previous month">‹</button>
+      <button class="navbtn" id="mPrev" aria-label="Bulan sebelumnya">‹</button>
       <div class="t" id="mMonLabel"></div>
-      <button class="navbtn" id="mNext" aria-label="Next month">›</button>
+      <button class="navbtn" id="mNext" aria-label="Bulan berikutnya">›</button>
     </div>
     <div class="card msum">
-      <div class="top"><span class="muted small"><em>Total in all pockets</em></span><button class="mini" id="mHide" aria-label="Hide amounts">👁 Hide</button></div>
+      <div class="top"><span class="muted small"><em>Total semua kantong</em></span><button class="mini" id="mHide" aria-label="Sembunyikan nominal">👁 Tutup</button></div>
       <div class="big" id="mTotal">Rp 0</div>
       <div class="three">
-        <div><span>Income</span><b class="pos" id="mInc">Rp 0</b></div>
-        <div><span>Expense</span><b class="neg" id="mExp">Rp 0</b></div>
-        <div><span>Net this month</span><b id="mNet">Rp 0</b></div>
+        <div><span>Pemasukan</span><b class="pos" id="mInc">Rp 0</b></div>
+        <div><span>Pengeluaran</span><b class="neg" id="mExp">Rp 0</b></div>
+        <div><span>Selisih bulan ini</span><b id="mNet">Rp 0</b></div>
       </div>
     </div>
-    <div class="sec-row"><h2 class="sec">Pockets <i>· tap to edit</i></h2><button class="mini" id="arrangePk">⇅ Arrange</button></div>
+    <div class="sec-row"><h2 class="sec">Kantong <i>· ketuk untuk ubah</i></h2><button class="mini" id="arrangePk">⇅ Urutkan</button></div>
     <div class="pockets" id="pocketGrid"></div>
-    <div class="sec-row"><h2 class="sec">Spending <i>· by category</i></h2><button class="mini" id="editCats">Categories</button></div>
+    <div class="sec-row"><h2 class="sec">Pengeluaran <i>· per kategori</i></h2><button class="mini" id="editCats">Kategori</button></div>
     <div class="card bars" id="catBars"></div>
-    <div class="sec-row"><h2 class="sec">Transactions</h2></div>
+    <div class="sec-row"><h2 class="sec">Transaksi</h2></div>
     <div id="txList"></div>
-    <button class="fab" id="addTx" aria-label="Add transaction">+</button>
+    <button class="fab" id="addTx" aria-label="Tambah transaksi">+</button>
   </section>
 
   <!-- GOALS -->
   <section class="view" id="v-goals">
     <div id="tgList"></div>
     <div id="saveGoals"></div>
-    <button class="btn block" id="addTarget">+ New goal</button>
-    <p class="small muted"><em>A goal is any amount you want to reach within a period — pages of Qur'an, days of sunnah fasting, times of sadaqah, juz memorised. Log your daily amount in Ibadah › Today and the app works out what's left and your daily pace. Savings goals come from your Money pockets.</em></p>
+    <button class="btn block" id="addTarget">+ Target baru</button>
+    <p class="small muted"><em>Target adalah jumlah yang ingin kamu capai dalam rentang waktu tertentu — halaman Al-Qur'an, hari puasa sunnah, kali sedekah, atau juz hafalan. Catat jumlah harianmu di Ibadah › Pelacak, nanti sisa dan kebutuhan per harinya dihitung otomatis. Target tabungan diambil dari kantong di Keuangan.</em></p>
   </section>
 
   <!-- DUAS & NOTES -->
   <section class="view" id="v-doa">
     <div class="nbar">
       <div class="chips" id="doaCats"></div>
-      <button class="mini" id="manageBm" aria-label="Arrange bookmarks">⇅ Bookmarks</button>
+      <button class="mini" id="manageBm" aria-label="Atur label">⇅ Label</button>
     </div>
     <div class="chips" style="padding-top:0">
-      <button id="addDua">+ New note</button><button id="arrangeNotes">⇅ Arrange</button>
-      <button id="aMinus" aria-label="Smaller Arabic">A−</button><button id="aPlus" aria-label="Larger Arabic">A+</button>
-      <select id="arFont" aria-label="Arabic font">
+      <button id="addDua">+ Catatan baru</button><button id="arrangeNotes">⇅ Urutkan</button>
+      <button id="aMinus" aria-label="Perkecil huruf Arab">A−</button><button id="aPlus" aria-label="Perbesar huruf Arab">A+</button>
+      <select id="arFont" aria-label="Font Arab">
         <option value="sch">Scheherazade New</option><option value="amiri">Amiri</option><option value="noto">Noto Naskh</option>
       </select>
     </div>
     <div id="doaList"></div>
-    <p class="small muted"><em>Tap a note to open it. Drag ⋮⋮ to reorder. Lines written in Arabic are shown right-to-left automatically.</em></p>
+    <p class="small muted"><em>Ketuk catatan untuk membukanya. Geser ⋮⋮ untuk mengubah urutan. Teks Arab otomatis tampil dari kanan ke kiri.</em></p>
   </section>
   <footer class="foot" id="appDesc"></footer>
 </div>
 
 <nav class="tabs" aria-label="Menu"><div class="in">
-  <button data-v="money"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5.5A2.5 2.5 0 0 0 16.5 3h-11A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21h13a2.5 2.5 0 0 0 2.5-2.5V10a2.5 2.5 0 0 0-2.5-2.5H5.5"/><circle cx="16.5" cy="14.25" r="1.3" fill="currentColor"/></svg><span>Money</span></button>
-  <button data-v="planner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h10M9 12h10M9 19h10"/><path d="m3.5 5 1.2 1.2L6.8 4M3.5 12l1.2 1.2 2.1-2.2"/><circle cx="5" cy="19" r="1.2"/></svg><span>Planner</span></button>
-  <button data-v="home" class="home on"><span class="hb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7V19a1.5 1.5 0 0 1-1.5 1.5h-4v-6h-6v6H5A1.5 1.5 0 0 1 3.5 19Z"/></svg></span><span>Home</span></button>
+  <button data-v="money"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V5.5A2.5 2.5 0 0 0 16.5 3h-11A2.5 2.5 0 0 0 3 5.5v13A2.5 2.5 0 0 0 5.5 21h13a2.5 2.5 0 0 0 2.5-2.5V10a2.5 2.5 0 0 0-2.5-2.5H5.5"/><circle cx="16.5" cy="14.25" r="1.3" fill="currentColor"/></svg><span>Keuangan</span></button>
+  <button data-v="planner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h10M9 12h10M9 19h10"/><path d="m3.5 5 1.2 1.2L6.8 4M3.5 12l1.2 1.2 2.1-2.2"/><circle cx="5" cy="19" r="1.2"/></svg><span>Rencana</span></button>
+  <button data-v="home" class="home on"><span class="hb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7V19a1.5 1.5 0 0 1-1.5 1.5h-4v-6h-6v6H5A1.5 1.5 0 0 1 3.5 19Z"/></svg></span><span>Beranda</span></button>
   <button data-v="ibadah"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><span>Ibadah</span></button>
-  <button data-v="goals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>Goals</span></button>
+  <button data-v="goals"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg><span>Target</span></button>
 </div></nav>
 
 <dialog id="dTarget"><form class="dlg f" id="fTarget" method="dialog">
-  <h2 class="t" id="dTargetTitle">New goal</h2>
-  <p class="small muted" style="margin:0"><em>Quick start:</em></p>
+  <h2 class="t" id="dTargetTitle">Target baru</h2>
+  <p class="small muted" style="margin:0"><em>Pilihan cepat:</em></p>
   <div class="presets">
-    <button type="button" data-p="quran2">Khatam Qur'an 2× · 2027</button>
-    <button type="button" data-p="fast">Sunnah fasting</button>
-    <button type="button" data-p="sadaqah">Daily sadaqah</button>
-    <button type="button" data-p="hifz">Memorise a juz</button>
+    <button type="button" data-p="quran2">Khatam Al-Qur'an 2× · 2027</button>
+    <button type="button" data-p="fast">Puasa sunnah</button>
+    <button type="button" data-p="sadaqah">Sedekah harian</button>
+    <button type="button" data-p="hifz">Hafalan 1 juz</button>
   </div>
-  <label for="tgName">Goal name</label><input id="tgName" required placeholder="e.g. Read Qur'an 2× in 2027">
+  <label for="tgName">Nama target</label><input id="tgName" required placeholder="mis. Khatam Al-Qur'an 2× di 2027">
   <div class="two">
-    <div><label for="tgTotal">Target amount</label><input id="tgTotal" type="number" min="1" step="any" required placeholder="e.g. 1208"></div>
-    <div><label for="tgUnit">Unit</label><input id="tgUnit" required placeholder="pages, days, times…" list="units"></div>
+    <div><label for="tgTotal">Jumlah target</label><input id="tgTotal" type="number" min="1" step="any" required placeholder="mis. 1208"></div>
+    <div><label for="tgUnit">Satuan</label><input id="tgUnit" required placeholder="halaman, hari, kali…" list="units"></div>
   </div>
-  <datalist id="units"><option value="pages"><option value="ayat"><option value="juz"><option value="days"><option value="times"><option value="rakaat"></datalist>
+  <datalist id="units"><option value="halaman"><option value="ayat"><option value="juz"><option value="hari"><option value="kali"><option value="rakaat"></datalist>
   <div class="two">
-    <div><label for="tgStart">Start</label><input id="tgStart" type="date" required></div>
-    <div><label for="tgEnd">End</label><input id="tgEnd" type="date" required></div>
+    <div><label for="tgStart">Mulai</label><input id="tgStart" type="date" required></div>
+    <div><label for="tgEnd">Selesai</label><input id="tgEnd" type="date" required></div>
   </div>
   <div class="row-actions">
-    <button class="btn" type="submit">Save</button>
-    <button class="btn ghost" type="button" id="cancelTarget">Cancel</button>
+    <button class="btn" type="submit">Simpan</button>
+    <button class="btn ghost" type="button" id="cancelTarget">Batal</button>
     <span style="flex:1"></span>
-    <button class="btn danger" type="button" id="delTarget" hidden>Delete</button>
+    <button class="btn danger" type="button" id="delTarget" hidden>Hapus</button>
   </div>
 </form></dialog>
 
 <dialog id="dDua" class="tall"><form class="dlg f" id="fDua" method="dialog">
-  <h2 class="t" id="dDuaTitle" tabindex="-1" autofocus>New note</h2>
-  <label for="duTitle">Title</label><input id="duTitle" required placeholder="e.g. Morning dhikr, Kajian Jumat">
-  <label>Bookmark <span style="font-weight:500"><em>· tap to choose, or add a new one</em></span></label>
+  <h2 class="t" id="dDuaTitle" tabindex="-1" autofocus>Catatan baru</h2>
+  <label for="duTitle">Judul</label><input id="duTitle" required placeholder="mis. Dzikir pagi, Kajian Jumat">
+  <label>Label <span style="font-weight:500"><em>· ketuk untuk memilih, atau tambah baru</em></span></label>
   <div class="presets" id="duLabelChips"></div>
-  <div class="addrow" style="padding-top:2px"><input id="duNewBm" placeholder="New bookmark…" autocomplete="off"><button type="button" id="duAddBm" aria-label="Add bookmark">+</button></div>
-  <label for="duBody">Note</label>
-  <textarea id="duBody" class="notebody" dir="auto" placeholder="Write or paste anything — Arabic, latin, meaning, your own notes…"></textarea>
-  <p class="small muted" style="margin:6px 0 0"><em>Tips: Arabic lines appear in Arabic font, right-to-left. Start a line with # for a heading, - for a bullet, wrap words in **double stars** for bold.</em></p>
+  <div class="addrow" style="padding-top:2px"><input id="duNewBm" placeholder="Label baru…" autocomplete="off"><button type="button" id="duAddBm" aria-label="Tambah label">+</button></div>
+  <label for="duBody">Catatan</label>
+  <textarea id="duBody" class="notebody" dir="auto" placeholder="Tulis atau tempel apa saja — Arab, latin, arti, catatanmu sendiri…"></textarea>
+  <p class="small muted" style="margin:6px 0 0"><em>Tips: teks Arab otomatis memakai font Arab, dari kanan ke kiri. Awali baris dengan # untuk judul, - untuk poin, dan apit kata dengan **dua bintang** untuk huruf tebal.</em></p>
   <div class="row-actions">
-    <button class="btn" type="submit">Save</button>
-    <button class="btn ghost" type="button" id="cancelDua">Cancel</button>
+    <button class="btn" type="submit">Simpan</button>
+    <button class="btn ghost" type="button" id="cancelDua">Batal</button>
     <span style="flex:1"></span>
-    <button class="btn danger" type="button" id="delDua" hidden>Delete</button>
+    <button class="btn danger" type="button" id="delDua" hidden>Hapus</button>
   </div>
 </form></dialog>
 
 <dialog id="dBm"><div class="dlg">
-  <h2 class="t" tabindex="-1" autofocus>Bookmarks</h2>
-  <p class="small muted" style="margin:0"><em>Drag ⋮⋮ to change the order. Rename by typing. Removing a bookmark keeps its notes.</em></p>
+  <h2 class="t" tabindex="-1" autofocus>Label</h2>
+  <p class="small muted" style="margin:0"><em>Geser ⋮⋮ untuk mengubah urutan. Ketik untuk mengganti nama. Menghapus label tidak menghapus catatannya.</em></p>
   <div id="bmList" class="sortlist"></div>
-  <div class="addrow"><input id="bmNew" placeholder="New bookmark…" autocomplete="off"><button type="button" id="bmAdd" aria-label="Add bookmark">+</button></div>
-  <div class="row-actions"><span style="flex:1"></span><button class="btn" id="closeBm">Done</button></div>
+  <div class="addrow"><input id="bmNew" placeholder="Label baru…" autocomplete="off"><button type="button" id="bmAdd" aria-label="Tambah label">+</button></div>
+  <div class="row-actions"><span style="flex:1"></span><button class="btn" id="closeBm">Selesai</button></div>
 </div></dialog>
 
 <dialog id="dTx"><form class="dlg f" id="fTx" method="dialog">
-  <h2 class="t" id="dTxTitle" tabindex="-1" autofocus>New transaction</h2>
-  <div class="seg" id="txType"><button type="button" data-t="exp">Expense</button><button type="button" data-t="inc">Income</button><button type="button" data-t="trf">Transfer</button></div>
-  <label for="txAmt">Amount</label><input id="txAmt" class="amt" inputmode="numeric" autocomplete="off" placeholder="Rp 0">
-  <div id="txCatWrap"><label>Category</label><div class="presets" id="txCats"></div></div>
+  <h2 class="t" id="dTxTitle" tabindex="-1" autofocus>Transaksi baru</h2>
+  <div class="seg" id="txType"><button type="button" data-t="exp">Pengeluaran</button><button type="button" data-t="inc">Pemasukan</button><button type="button" data-t="trf">Transfer</button></div>
+  <label for="txAmt">Nominal</label><input id="txAmt" class="amt" inputmode="numeric" autocomplete="off" placeholder="Rp 0">
+  <div id="txCatWrap"><label>Kategori</label><div class="presets" id="txCats"></div></div>
   <div class="two">
-    <div><label for="txPocket" id="txPLabel">From pocket</label><select id="txPocket"></select></div>
-    <div id="txToWrap"><label for="txTo">To pocket</label><select id="txTo"></select></div>
+    <div><label for="txPocket" id="txPLabel">Dari kantong</label><select id="txPocket"></select></div>
+    <div id="txToWrap"><label for="txTo">Ke kantong</label><select id="txTo"></select></div>
   </div>
-  <label for="txDate">Date</label><input id="txDate" type="date" required>
-  <label for="txNote">Note</label><input id="txNote" placeholder="optional, e.g. lunch with team">
+  <label for="txDate">Tanggal</label><input id="txDate" type="date" required>
+  <label for="txNote">Catatan</label><input id="txNote" placeholder="opsional, mis. makan siang bareng tim">
   <div class="row-actions">
-    <button class="btn" type="submit">Save</button>
-    <button class="btn ghost" type="button" id="cancelTx">Cancel</button>
+    <button class="btn" type="submit">Simpan</button>
+    <button class="btn ghost" type="button" id="cancelTx">Batal</button>
     <span style="flex:1"></span>
-    <button class="btn danger" type="button" id="delTx" hidden>Delete</button>
+    <button class="btn danger" type="button" id="delTx" hidden>Hapus</button>
   </div>
 </form></dialog>
 
 <dialog id="dPocket"><form class="dlg f" id="fPocket" method="dialog">
-  <h2 class="t" id="dPocketTitle" tabindex="-1" autofocus>New pocket</h2>
-  <label for="pkName">Pocket name</label><input id="pkName" required placeholder="e.g. Emergency fund, Umrah, Monthly shopping">
-  <label>Colour</label><div class="swatches" id="pkColors"></div>
-  <label for="pkInit">Starting balance</label><input id="pkInit" class="amt" inputmode="numeric" autocomplete="off" placeholder="Rp 0">
-  <p class="small muted" style="margin:6px 0 0"><em>Optional goal for this pocket:</em></p>
+  <h2 class="t" id="dPocketTitle" tabindex="-1" autofocus>Kantong baru</h2>
+  <label for="pkName">Nama kantong</label><input id="pkName" required placeholder="mis. Dana darurat, Umroh, Belanja bulanan">
+  <label>Warna</label><div class="swatches" id="pkColors"></div>
+  <label for="pkInit">Saldo awal</label><input id="pkInit" class="amt" inputmode="numeric" autocomplete="off" placeholder="Rp 0">
+  <p class="small muted" style="margin:6px 0 0"><em>Target untuk kantong ini (opsional):</em></p>
   <div class="two">
-    <div><label for="pkTarget">Target amount</label><input id="pkTarget" inputmode="numeric" autocomplete="off" placeholder="Rp 0"></div>
-    <div><label for="pkDue">Reach it by</label><input id="pkDue" type="date"></div>
+    <div><label for="pkTarget">Jumlah target</label><input id="pkTarget" inputmode="numeric" autocomplete="off" placeholder="Rp 0"></div>
+    <div><label for="pkDue">Tercapai sebelum</label><input id="pkDue" type="date"></div>
   </div>
   <div class="pinfo" id="pkInfo" hidden></div>
   <div class="row-actions">
-    <button class="btn" type="submit">Save</button>
-    <button class="btn ghost" type="button" id="cancelPocket">Cancel</button>
+    <button class="btn" type="submit">Simpan</button>
+    <button class="btn ghost" type="button" id="cancelPocket">Batal</button>
     <span style="flex:1"></span>
-    <button class="btn danger" type="button" id="delPocket" hidden>Delete</button>
+    <button class="btn danger" type="button" id="delPocket" hidden>Hapus</button>
   </div>
 </form></dialog>
 
 <dialog id="dCats"><div class="dlg">
-  <h2 class="t" tabindex="-1" autofocus>Categories</h2>
-  <div class="seg" id="catType" style="grid-template-columns:1fr 1fr"><button type="button" data-t="exp" class="on">Expense</button><button type="button" data-t="inc">Income</button></div>
-  <p class="small muted"><em>Emoji + name. Removing a category keeps old transactions (shown as "Uncategorised").</em></p>
+  <h2 class="t" tabindex="-1" autofocus>Kategori</h2>
+  <div class="seg" id="catType" style="grid-template-columns:1fr 1fr"><button type="button" data-t="exp" class="on">Pengeluaran</button><button type="button" data-t="inc">Pemasukan</button></div>
+  <p class="small muted"><em>Emoji + nama. Menghapus kategori tidak menghapus transaksi lama (tampil sebagai "Tanpa kategori").</em></p>
   <div id="catEditor"></div>
-  <div class="row-actions"><button class="btn ghost" id="addCat">+ Add category</button><span style="flex:1"></span><button class="btn" id="closeCats">Done</button></div>
+  <div class="row-actions"><button class="btn ghost" id="addCat">+ Tambah kategori</button><span style="flex:1"></span><button class="btn" id="closeCats">Selesai</button></div>
 </div></dialog>
 
 <dialog id="dTask"><form class="dlg f" id="fTask" method="dialog">
-  <h2 class="t" tabindex="-1" autofocus>Edit task</h2>
-  <label for="tkTitle">Task</label><input id="tkTitle" required>
+  <h2 class="t" tabindex="-1" autofocus>Ubah tugas</h2>
+  <label for="tkTitle">Tugas</label><input id="tkTitle" required>
   <div class="two">
-    <div><label for="tkDue">Due date</label><input id="tkDue" type="date"></div>
-    <div><label>&nbsp;</label><button type="button" class="btn ghost block" id="tkNoDate">No date</button></div>
+    <div><label for="tkDue">Tenggat</label><input id="tkDue" type="date"></div>
+    <div><label>&nbsp;</label><button type="button" class="btn ghost block" id="tkNoDate">Tanpa tanggal</button></div>
   </div>
-  <label for="tkNote">Note</label><textarea id="tkNote" rows="3" placeholder="optional"></textarea>
+  <label for="tkNote">Catatan</label><textarea id="tkNote" rows="3" placeholder="opsional"></textarea>
   <div class="row-actions">
-    <button class="btn" type="submit">Save</button>
-    <button class="btn ghost" type="button" id="cancelTask">Cancel</button>
+    <button class="btn" type="submit">Simpan</button>
+    <button class="btn ghost" type="button" id="cancelTask">Batal</button>
     <span style="flex:1"></span>
-    <button class="btn danger" type="button" id="delTask">Delete</button>
+    <button class="btn danger" type="button" id="delTask">Hapus</button>
   </div>
 </form></dialog>
 
 <dialog id="dHabits"><div class="dlg">
-  <h2 class="t" tabindex="-1" autofocus>Habits</h2>
-  <p class="small muted" style="margin:0"><em>Check = done / not done. Count = a number per day (e.g. 8 glasses of water). Choose daily, or a few times a week.</em></p>
+  <h2 class="t" tabindex="-1" autofocus>Kebiasaan</h2>
+  <p class="small muted" style="margin:0"><em>Centang = sudah / belum. Hitung = jumlah per hari (mis. 8 gelas air). Pilih setiap hari, atau beberapa kali seminggu.</em></p>
   <div id="habitEditor"></div>
-  <div class="row-actions"><button class="btn ghost" id="addHabit">+ Add habit</button><span style="flex:1"></span><button class="btn" id="closeHabits">Done</button></div>
+  <div class="row-actions"><button class="btn ghost" id="addHabit">+ Tambah kebiasaan</button><span style="flex:1"></span><button class="btn" id="closeHabits">Selesai</button></div>
 </div></dialog>
 
 <dialog id="dPkOrder"><div class="dlg">
-  <h2 class="t" tabindex="-1" autofocus>Arrange pockets</h2>
-  <p class="small muted" style="margin:0"><em>Drag ⋮⋮ to change the order.</em></p>
+  <h2 class="t" tabindex="-1" autofocus>Urutkan kantong</h2>
+  <p class="small muted" style="margin:0"><em>Geser ⋮⋮ untuk mengubah urutan.</em></p>
   <div id="pkOrderList" class="sortlist"></div>
-  <div class="row-actions"><span style="flex:1"></span><button class="btn" id="closePkOrder">Done</button></div>
+  <div class="row-actions"><span style="flex:1"></span><button class="btn" id="closePkOrder">Selesai</button></div>
 </div></dialog>
 
 <dialog id="dPractices"><div class="dlg">
-  <h2 class="t" tabindex="-1" autofocus>Daily practices</h2>
+  <h2 class="t" tabindex="-1" autofocus>Amalan harian</h2>
   <div id="itemEditor"></div>
-  <div class="row-actions"><button class="btn ghost" id="addItem">+ Add practice</button></div>
-  <div class="row-actions" style="margin-top:16px"><button class="btn block" id="closePractices">Done</button></div>
+  <div class="row-actions"><button class="btn ghost" id="addItem">+ Tambah amalan</button></div>
+  <div class="row-actions" style="margin-top:16px"><button class="btn block" id="closePractices">Selesai</button></div>
 </div></dialog>
 
 <dialog id="dNoteOrder"><div class="dlg">
-  <h2 class="t" tabindex="-1" autofocus>Arrange notes</h2>
+  <h2 class="t" tabindex="-1" autofocus>Urutkan catatan</h2>
   <p class="small muted" style="margin:0" id="noteOrderHint"></p>
   <div id="noteOrderList" class="sortlist"></div>
-  <div class="row-actions"><span style="flex:1"></span><button class="btn" id="closeNoteOrder">Done</button></div>
+  <div class="row-actions"><span style="flex:1"></span><button class="btn" id="closeNoteOrder">Selesai</button></div>
 </div></dialog>
 
 <dialog id="dSettings"><div class="dlg">
-  <h2 class="t" tabindex="-1" autofocus>Settings</h2>
-  <p class="small muted" style="margin:0"><em>Version 1.0</em></p>
+  <h2 class="t" tabindex="-1" autofocus>Pengaturan</h2>
+  <p class="small muted" style="margin:0"><em>Versi 1.1</em></p>
 
-  <h2 class="sec">Google Sheets sync</h2>
-  <p class="small muted" style="margin-top:0"><em>Paste your Apps Script Web App URL and the same secret key as <code>KUNCI</code>. Do this on each device.</em></p>
+  <h2 class="sec">Sinkronisasi Google Sheets</h2>
+  <p class="small muted" style="margin-top:0"><em>Tempel URL Web App dari Apps Script dan kunci rahasia yang sama dengan <code>KUNCI</code>. Lakukan di setiap perangkat.</em></p>
   <form class="f" id="fSync" style="margin:0">
-    <label for="syncUrl">Web App URL</label><input id="syncUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off">
-    <label for="syncKey">Secret key</label><input id="syncKey" type="password" autocomplete="off" placeholder="your secret key">
+    <label for="syncUrl">URL Web App</label><input id="syncUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off">
+    <label for="syncKey">Kunci rahasia</label><input id="syncKey" type="password" autocomplete="off" placeholder="kunci rahasiamu">
     <div class="row-actions" style="flex-wrap:wrap">
-      <button class="btn" type="submit">Save &amp; sync</button>
-      <button class="btn danger" type="button" id="syncOff" hidden>Disconnect</button>
+      <button class="btn" type="submit">Simpan &amp; sinkronkan</button>
+      <button class="btn danger" type="button" id="syncOff" hidden>Putuskan</button>
     </div>
   </form>
   <p class="small" id="syncInfo" style="margin:8px 0 0"></p>
 
-  <h2 class="sec">Backup</h2>
-  <p class="small muted" style="margin-top:0"><em>Your data lives in this browser (and in your Google Sheet when sync is on). Download a backup now and then.</em></p>
+  <h2 class="sec">Cadangan</h2>
+  <p class="small muted" style="margin-top:0"><em>Datamu tersimpan di browser ini (dan di Google Sheet jika sinkronisasi aktif). Sesekali, unduh cadangannya.</em></p>
   <div class="row-actions" style="flex-wrap:wrap">
-    <button class="btn" id="exportBtn">Download backup</button>
-    <button class="btn ghost" id="copyBtn">Copy data</button>
-    <label class="btn ghost" style="cursor:pointer">Restore from file<input type="file" id="importFile" accept=".json,application/json" hidden></label>
+    <button class="btn" id="exportBtn">Unduh cadangan</button>
+    <button class="btn ghost" id="copyBtn">Salin data</button>
+    <label class="btn ghost" style="cursor:pointer">Pulihkan dari file<input type="file" id="importFile" accept=".json,application/json" hidden></label>
   </div>
-  <label class="small muted" for="pasteData" style="display:block;margin-top:12px"><em>Or paste backup data here:</em></label>
+  <label class="small muted" for="pasteData" style="display:block;margin-top:12px"><em>Atau tempel data cadangan di sini:</em></label>
   <textarea id="pasteData" rows="3" placeholder='{"v":2,...}'></textarea>
-  <div class="row-actions"><button class="btn ghost" id="pasteBtn">Restore from text</button></div>
+  <div class="row-actions"><button class="btn ghost" id="pasteBtn">Pulihkan dari teks</button></div>
 
-  <div class="row-actions" style="margin-top:20px"><button class="btn block" id="closeSettings">Done</button></div>
+  <div class="row-actions" style="margin-top:20px"><button class="btn block" id="closeSettings">Selesai</button></div>
 </div></dialog>
 
 <div class="toast" id="toast"></div>
@@ -652,47 +652,47 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
 <script>
 /* ===== NAMA — isi di antara tanda kutip =====
    APP_NAME  = nama aplikasi (judul di atas & nama tab)
-   USER_NAME = nama panggilan untuk sapaan, contoh: "Good morning, Budi" */
+   USER_NAME = nama panggilan untuk sapaan, contoh: "Selamat pagi, Budi" */
 const APP_NAME = "";
 const USER_NAME = "";
-const APP_DESC = "consistency over intensity.<br>little by little, day by day.";
+const APP_DESC = "konsisten lebih penting daripada intensitas.<br>sedikit demi sedikit, hari demi hari.";
 
 /* ===== STARTER DUAS =====
    Only used the first time the app opens. After that, add & edit duas inside the app (Duas tab). */
 const DATA = [
- {id:"setelah-sholat", stage:"After Prayer", title:"Duas after the fard prayer",
-  note:"Order follows the @tausiah.muslimah post (\"Day 1 ngafalin doa sholat\").", doas:[
-  {t:"1. Praising & glorifying Allah", src:"A dua commonly practised by the ulama", parts:[{
+ {id:"setelah-sholat", stage:"Setelah Sholat", title:"Doa setelah sholat wajib",
+  note:"Urutan mengikuti postingan @tausiah.muslimah (\"Day 1 ngafalin doa sholat\").", doas:[
+  {t:"1. Memuji & mengagungkan Allah", src:"Doa yang biasa diamalkan para ulama", parts:[{
     ar:"بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ، اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ، حَمْدًا شَاكِرِيْنَ، حَمْدًا نَاعِمِيْنَ، حَمْدًا يُوَافِيْ نِعَمَهُ وَيُكَافِئُ مَزِيْدَهُ، يَا رَبَّنَا لَكَ الْحَمْدُ كَمَا يَنْبَغِيْ لِجَلَالِ وَجْهِكَ وَعَظِيْمِ سُلْطَانِكَ",
     lat:"Bismillahirrahmanirrahim, alhamdulillahi rabbil 'alamin, hamdan syakirin, hamdan na'imin, hamdan yuwafi ni'amahu wa yukafi'u mazidah, ya rabbana lakal hamdu kama yanbaghi li jalali wajhika wa 'azhimi sulthanik.",
     tr:"Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah, Tuhan semesta alam, dengan pujian orang-orang yang bersyukur dan orang-orang yang diberi nikmat, pujian yang sepadan dengan nikmat-Nya dan menjamin tambahannya. Wahai Tuhan kami, bagi-Mu segala puji sebagaimana layaknya bagi keagungan wajah-Mu dan kebesaran kekuasaan-Mu."}]},
-  {t:"2. Salawat upon the Prophet ﷺ", parts:[{
+  {t:"2. Shalawat kepada Nabi ﷺ", parts:[{
     ar:"اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ",
     lat:"Allahumma sholli wa sallim 'ala sayyidina Muhammad wa 'ala ali sayyidina Muhammad.",
     tr:"Ya Allah, limpahkanlah shalawat dan salam kepada junjungan kami Nabi Muhammad dan kepada keluarga junjungan kami Nabi Muhammad."}]},
-  {t:"3. Dua for wellbeing in this world & the next", src:"NU Online – Doa Selamat Dunia Akhirat", parts:[{
+  {t:"3. Doa selamat dunia & akhirat", src:"NU Online – Doa Selamat Dunia Akhirat", parts:[{
     ar:"اَللّٰهُمَّ إِنَّا نَسْأَلُكَ سَلَامَةً فِي الدِّيْنِ، وَعَافِيَةً فِي الْجَسَدِ، وَزِيَادَةً فِي الْعِلْمِ، وَبَرَكَةً فِي الرِّزْقِ، وَتَوْبَةً قَبْلَ الْمَوْتِ، وَرَحْمَةً عِنْدَ الْمَوْتِ، وَمَغْفِرَةً بَعْدَ الْمَوْتِ",
     lat:"Allahumma inna nas-aluka salamatan fiddin, wa 'afiyatan fil jasad, wa ziyadatan fil 'ilmi, wa barakatan firrizqi, wa taubatan qablal maut, wa rahmatan 'indal maut, wa maghfiratan ba'dal maut.",
     tr:"Ya Allah, kami memohon kepada-Mu keselamatan dalam agama, kesehatan badan, tambahan ilmu, keberkahan rezeki, taubat sebelum mati, rahmat ketika mati, dan ampunan setelah mati."}]},
-  {t:"4. Dua for an easy passing (sakaratul maut)", src:"NU Online – continuation of Doa Selamat Dunia Akhirat", parts:[{
+  {t:"4. Doa dimudahkan saat sakaratul maut", src:"NU Online – lanjutan Doa Selamat Dunia Akhirat", parts:[{
     ar:"اَللّٰهُمَّ هَوِّنْ عَلَيْنَا فِيْ سَكَرَاتِ الْمَوْتِ، وَالنَّجَاةَ مِنَ النَّارِ، وَالْعَفْوَ عِنْدَ الْحِسَابِ",
     lat:"Allahumma hawwin 'alaina fi sakaratil maut, wan najata minan nar, wal 'afwa 'indal hisab.",
     tr:"Ya Allah, mudahkanlah kami dalam menghadapi sakaratul maut, selamatkan kami dari api neraka, dan berilah ampunan ketika hisab (perhitungan amal)."}]},
-  {t:"5. Dua of Prophet Adam & for a steadfast heart", src:"QS Al-A'raf: 23 + QS Ali 'Imran: 8", parts:[{
+  {t:"5. Doa Nabi Adam & doa keteguhan hati", src:"QS Al-A'raf: 23 + QS Ali 'Imran: 8", parts:[{
     ar:"رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُوْنَنَّ مِنَ الْخَاسِرِيْنَ، رَبَّنَا لَا تُزِغْ قُلُوْبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ",
     lat:"Rabbana zhalamna anfusana wa illam taghfir lana wa tarhamna lanakunanna minal khasirin. Rabbana la tuzigh qulubana ba'da idz hadaitana wa hab lana min ladunka rahmah, innaka antal wahhab.",
     tr:"Ya Tuhan kami, kami telah menzalimi diri kami sendiri. Jika Engkau tidak mengampuni dan tidak merahmati kami, niscaya kami termasuk orang-orang yang rugi. Ya Tuhan kami, janganlah Engkau jadikan hati kami berpaling setelah Engkau beri kami petunjuk, dan anugerahkanlah kepada kami rahmat dari sisi-Mu. Sesungguhnya Engkau Maha Pemberi."}]},
-  {t:"6. For a blessed family + the all-encompassing dua", src:"QS Al-Furqan: 74 + QS Al-Baqarah: 201", parts:[{
+  {t:"6. Doa untuk keluarga + doa sapu jagat", src:"QS Al-Furqan: 74 + QS Al-Baqarah: 201", parts:[{
     ar:"رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِيْنَ إِمَامًا، رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
     lat:"Rabbana hab lana min azwajina wa dzurriyyatina qurrata a'yun waj'alna lil muttaqina imama. Rabbana atina fiddunya hasanah wa fil akhirati hasanah wa qina 'adzaban nar.",
     tr:"Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyejuk mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa. Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, serta lindungilah kami dari azab neraka."}]},
-  {t:"7. Closing tasbih", src:"QS As-Saffat: 180–182", parts:[{
+  {t:"7. Tasbih penutup", src:"QS As-Saffat: 180–182", parts:[{
     ar:"سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُوْنَ، وَسَلَامٌ عَلَى الْمُرْسَلِيْنَ، وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ",
     lat:"Subhana rabbika rabbil 'izzati 'amma yashifun, wa salamun 'alal mursalin, walhamdulillahi rabbil 'alamin.",
     tr:"Mahasuci Tuhanmu, Tuhan pemilik kemuliaan, dari apa yang mereka sifatkan. Salam sejahtera bagi para rasul. Segala puji bagi Allah, Tuhan semesta alam."}]}
  ]},
- {id:"tahajud", stage:"Tahajjud", title:"Tahajjud prayer", doas:[
-  {t:"Dua after Tahajjud", w:"Recited after the salam, or after completing all rakaat of tahajjud.", src:"HR al-Bukhari & Muslim · Al-Adzkar (Imam an-Nawawi) · NU Online", parts:[{
+ {id:"tahajud", stage:"Tahajud", title:"Sholat Tahajud", doas:[
+  {t:"Doa setelah Tahajud", w:"Dibaca setelah salam, atau setelah menyelesaikan seluruh rakaat tahajud.", src:"HR al-Bukhari & Muslim · Al-Adzkar (Imam an-Nawawi) · NU Online", parts:[{
     ar:"اَللّٰهُمَّ لَكَ الْحَمْدُ أَنْتَ قَيِّمُ السَّمٰوَاتِ وَالْأَرْضِ وَمَنْ فِيْهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ مَلِكُ السَّمٰوَاتِ وَالْأَرْضِ وَمَنْ فِيْهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ نُوْرُ السَّمٰوَاتِ وَالْأَرْضِ وَمَنْ فِيْهِنَّ، وَلَكَ الْحَمْدُ أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالنَّبِيُّوْنَ حَقٌّ، وَمُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَقٌّ، وَالسَّاعَةُ حَقٌّ. اَللّٰهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِيْ مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّيْ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، لَا إِلٰهَ إِلَّا أَنْتَ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
     lat:"Allâhumma lakal hamdu, anta qayyimus samâwâti wal ardhi wa man fîhinna. Wa lakal hamdu, anta malikus samâwâti wal ardhi wa man fîhinna. Wa lakal hamdu, anta nûrus samâwâti wal ardhi wa man fîhinna. Wa lakal hamdu antal haqq, wa wa'dukal haqq, wa liqâ'uka haqq, wa qauluka haqq, wal jannatu haqq, wan nâru haqq, wan nabiyyûna haqq, wa Muhammadun shallallâhu 'alaihi wa sallama haqq, was sâ'atu haqq. Allâhumma laka aslamtu, wa bika âmantu, wa 'alaika tawakkaltu, wa ilaika anabtu, wa bika khâshamtu, wa ilaika hâkamtu, faghfir lî mâ qaddamtu wa mâ akhkhartu wa mâ asrartu wa mâ a'lantu wa mâ anta a'lamu bihi minnî. Antal muqaddimu wa antal mu'akhkhiru, lâ ilâha illâ anta. Wa lâ haula wa lâ quwwata illâ billâh.",
     tr:"Ya Allah, segala puji bagi-Mu. Engkaulah penegak langit, bumi, dan semua yang ada di dalamnya. Segala puji bagi-Mu, Engkaulah Raja langit, bumi, dan semua yang ada di dalamnya. Segala puji bagi-Mu, Engkaulah cahaya langit, bumi, dan semua yang ada di dalamnya. Segala puji bagi-Mu, Engkaulah Yang Maha Benar. Janji-Mu benar, pertemuan dengan-Mu benar, firman-Mu benar, surga itu benar, neraka itu benar, para nabi itu benar, Nabi Muhammad SAW itu benar, dan hari Kiamat itu benar. Ya Allah, kepada-Mu aku berserah diri, kepada-Mu aku beriman, kepada-Mu aku bertawakal, kepada-Mu aku kembali, karena-Mu aku berselisih (membela kebenaran), dan kepada-Mu aku meminta keputusan. Maka ampunilah dosaku yang telah lalu dan yang kemudian, yang kusembunyikan dan yang kutampakkan, serta dosa yang Engkau lebih mengetahuinya daripada aku. Engkaulah Yang Maha Mendahulukan dan Engkaulah Yang Maha Mengakhirkan. Tiada Tuhan selain Engkau. Tiada daya dan kekuatan kecuali dengan pertolongan Allah."}]}
@@ -702,7 +702,7 @@ const DATA = [
 /* ===== STORAGE ===== */
 const KEY="my-steps-v1"; // separate from other apps on the same github.io address
 const DEFAULT_ITEMS=[
-  ["tahajud","Tahajud","sunnah"],["qabliyah-subuh","2 rakaat before Subuh","sunnah"],["subuh","Subuh","fard"],
+  ["tahajud","Tahajud","sunnah"],["qabliyah-subuh","2 rakaat sebelum Subuh","sunnah"],["subuh","Subuh","fard"],
   ["waqiah","Al-Waqi'ah","other"],["dhuha","Dhuha","sunnah"],["dhuhur","Dhuhur","fard"],["ashar","Ashar","fard"],
   ["maghrib","Maghrib","fard"],["isya","Isya","fard"],["taubat","Sholat Taubat","sunnah"],["mulk","Al-Mulk","other"]
 ].map(([id,name,k])=>({id,name,k,type:k==="fard"?"w":"s"}));
@@ -710,7 +710,7 @@ const OTHER_IDS=["waqiah","mulk"];
 function duaToNote(d){ // older structured duas -> free-form note
   if(typeof d.body==="string") return d;
   const parts=[d.w||"", d.ar||"", d.lat||"", d.tr?"Artinya: "+d.tr:"", d.src?"Sumber: "+d.src:""].filter(Boolean);
-  return {id:d.id,t:d.t||"Untitled",labels:Array.isArray(d.labels)?d.labels:[],body:parts.join("\n\n")};
+  return {id:d.id,t:d.t||"Tanpa judul",labels:Array.isArray(d.labels)?d.labels:[],body:parts.join("\n\n")};
 }
 function bmFrom(duas){const s=[];duas.forEach(d=>(d.labels||[]).forEach(l=>{if(l&&!s.includes(l))s.push(l)}));return s}
 function seedDuas(){ // built-in duas become your editable list
@@ -720,14 +720,27 @@ function seedDuas(){ // built-in duas become your editable list
 }
 function defMoney(){
   const c=(a)=>a.map(([id,e,n])=>({id,e,n}));
-  return {pockets:[{id:"main",name:"Main wallet",initial:0,color:0}],
-    cats:{exp:c([["food","🍽️","Food & drinks"],["transport","🚗","Transport"],["shopping","🛍️","Shopping"],["bills","🧾","Bills"],["health","💊","Health"],["sadaqah","🤲","Sadaqah"],["fun","🎉","Fun"],["other-e","📦","Other"]]),
-          inc:c([["salary","💼","Salary"],["business","📈","Business"],["gift","🎁","Gift"],["other-i","➕","Other"]])}};
+  return {pockets:[{id:"main",name:"Dompet utama",initial:0,color:0}],
+    cats:{exp:c([["food","🍽️","Makan & minum"],["transport","🚗","Transportasi"],["shopping","🛍️","Belanja"],["bills","🧾","Tagihan"],["health","💊","Kesehatan"],["sadaqah","🤲","Sedekah"],["fun","🎉","Hiburan"],["other-e","📦","Lainnya"]]),
+          inc:c([["salary","💼","Gaji"],["business","📈","Usaha"],["gift","🎁","Hadiah"],["other-i","➕","Lainnya"]])}};
 }
-function defHabits(){return [{id:"water",e:"💧",n:"Drink water",type:"count",goal:8,freq:"daily"},{id:"move",e:"🏃‍♀️",n:"Exercise",type:"check",goal:1,freq:"w3"},{id:"read",e:"📖",n:"Read a book",type:"check",goal:1,freq:"daily"}]}
-function blank(){return {v:2,items:DEFAULT_ITEMS.map(x=>({...x})),itemsT:0,log:{},logT:{},targets:[],targetsT:0,prog:{},progT:{},duas:seedDuas().map(duaToNote),duasT:0,bookmarks:["After Prayer","Tahajjud"],bookmarksT:0,money:defMoney(),moneyT:0,habits:defHabits(),habitsT:0,updated:Date.now()}}
+function defHabits(){return [{id:"water",e:"💧",n:"Minum air",type:"count",goal:8,freq:"daily"},{id:"move",e:"🏃‍♀️",n:"Olahraga",type:"check",goal:1,freq:"w3"},{id:"read",e:"📖",n:"Baca buku",type:"check",goal:1,freq:"daily"}]}
+function blank(){return {v:2,lang:"id",items:DEFAULT_ITEMS.map(x=>({...x})),itemsT:0,log:{},logT:{},targets:[],targetsT:0,prog:{},progT:{},duas:seedDuas().map(duaToNote),duasT:0,bookmarks:["Setelah Sholat","Tahajud"],bookmarksT:0,money:defMoney(),moneyT:0,habits:defHabits(),habitsT:0,updated:Date.now()}}
 function fixItems(items){ // add kind (fard/sunnah/other) to items from older versions
   return items.map(i=>{const k=i.k||(i.type==="w"?"fard":OTHER_IDS.includes(i.id)?"other":"sunnah");return {...i,k,type:k==="fard"?"w":"s"}});
+}
+const EN_ID={"2 rakaat before Subuh":"2 rakaat sebelum Subuh","Main wallet":"Dompet utama","Food & drinks":"Makan & minum","Transport":"Transportasi","Shopping":"Belanja","Bills":"Tagihan","Health":"Kesehatan","Sadaqah":"Sedekah","Fun":"Hiburan","Other":"Lainnya","Salary":"Gaji","Business":"Usaha","Gift":"Hadiah",
+  "Drink water":"Minum air","Exercise":"Olahraga","Read a book":"Baca buku","After Prayer":"Setelah Sholat","Tahajjud":"Tahajud",
+  "1. Praising & glorifying Allah":"1. Memuji & mengagungkan Allah","2. Salawat upon the Prophet ﷺ":"2. Shalawat kepada Nabi ﷺ","3. Dua for wellbeing in this world & the next":"3. Doa selamat dunia & akhirat","4. Dua for an easy passing (sakaratul maut)":"4. Doa dimudahkan saat sakaratul maut","5. Dua of Prophet Adam & for a steadfast heart":"5. Doa Nabi Adam & doa keteguhan hati","6. For a blessed family + the all-encompassing dua":"6. Doa untuk keluarga + doa sapu jagat","7. Closing tasbih":"7. Tasbih penutup","Dua after Tahajjud":"Doa setelah Tahajud",
+  "pages":"halaman","days":"hari","times":"kali","Khatam Qur'an 2× in 2027":"Khatam Al-Qur'an 2× di 2027","Sunnah fasting":"Puasa sunnah","Daily sadaqah":"Sedekah harian","Memorise a juz":"Hafalan 1 juz"};
+const BODY_ID=[["A dua commonly practised by the ulama","Doa yang biasa diamalkan para ulama"],["NU Online – continuation of Doa","NU Online – lanjutan Doa"],["Recited after the salam, or after completing all rakaat of tahajjud.","Dibaca setelah salam, atau setelah menyelesaikan seluruh rakaat tahajud."]];
+function toID(o){ // runs once: names built into the earlier English version -> Indonesian
+  if(o.lang==="id") return o;
+  const t=x=>Object.prototype.hasOwnProperty.call(EN_ID,x)?EN_ID[x]:x;
+  o.items.forEach(i=>i.name=t(i.name)); o.habits.forEach(h=>h.n=t(h.n)); o.targets.forEach(g=>{g.name=t(g.name);g.unit=t(g.unit)});
+  o.money.pockets.forEach(p=>p.name=t(p.name)); ["exp","inc"].forEach(y=>(o.money.cats[y]||[]).forEach(c=>c.n=t(c.n)));
+  o.duas.forEach(d=>{d.t=t(d.t); d.labels=[...new Set((d.labels||[]).map(t))]; BODY_ID.forEach(([a,b])=>d.body=d.body.replace(a,b))});
+  o.bookmarks=[...new Set(o.bookmarks.map(t))]; o.lang="id"; return o;
 }
 let memOnly=false;
 function load(){
@@ -750,7 +763,7 @@ function normalize(d){
     if(Array.isArray(d.items)) o.itemsT=o.itemsT||1;
     if(o.targets.length) o.targetsT=o.targetsT||1;
   }
-  return o;
+  return toID(o);
 }
 /* Merge two copies. log/prog: per date, most recent edit wins.
    Any other field X with a timestamp XT (items, targets, duas, …): the newer whole value wins.
@@ -797,11 +810,11 @@ const P=s=>{const [y,m,dd]=s.split("-").map(Number);return new Date(y,m-1,dd)};
 const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
 const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
 const dayDiff=(a,b)=>Math.round((b-a)/864e5);
-const LOC="en-GB";
+const LOC="id-ID";
 const fmtLong=d=>d.toLocaleDateString(LOC,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 const fmtShort=d=>d.toLocaleDateString(LOC,{day:"numeric",month:"short",year:"numeric"});
-const nf=n=>Number(n).toLocaleString("en-US",{maximumFractionDigits:1});
-function hijri(d){try{return new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(d)}catch(e){return ""}}
+const nf=n=>Number(n).toLocaleString("id-ID",{maximumFractionDigits:1});
+function hijri(d){try{return new Intl.DateTimeFormat("id-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(d)}catch(e){return ""}}
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),1800)}
 const uid=()=>Math.random().toString(36).slice(2,9);
 $("#appName").innerHTML=APP_NAME; document.title=$("#appName").textContent;
@@ -839,7 +852,7 @@ function setCur(d){cur=d; mon=new Date(d.getFullYear(),d.getMonth(),1); renderCa
 $("#prevDay").onclick=()=>setCur(addDays(cur,-1));
 $("#nextDay").onclick=()=>setCur(addDays(cur,1));
 $("#goToday").onclick=()=>setCur(today());
-const KIND={fard:"Fard",sunnah:"Sunnah",other:"Other"};
+const KIND={fard:"Wajib",sunnah:"Sunnah",other:"Lainnya"};
 function renderToday(){
   const key=k(cur), l=S.log[key]||{};
   $("#dLabel").textContent=cur.toLocaleDateString(LOC,{weekday:"long",day:"numeric",month:"long"});
@@ -854,9 +867,9 @@ function renderToday(){
   $("#tqWrap").hidden=!act.length;
   $("#tqList").innerHTML=act.map(g=>{
     const v=(S.prog[key]||{})[g.id]||0, st=tStats(g);
-    return `<div class="tq"><div class="info"><b>${esc(g.name)}</b><span class="small muted">${esc(g.unit)} today · pace ≈ ${nf(Math.ceil(st.perDay))}/day</span></div>
-      <div class="stepper" data-g="${esc(g.id)}"><button data-d="-1" aria-label="Less">−</button>
-      <input inputmode="decimal" value="${v||""}" placeholder="0" aria-label="${esc(g.unit)} today"><button data-d="1" aria-label="More">+</button></div></div>`}).join("");
+    return `<div class="tq"><div class="info"><b>${esc(g.name)}</b><span class="small muted">${esc(g.unit)} · perlu ≈ ${nf(Math.ceil(st.perDay))}/hari</span></div>
+      <div class="stepper" data-g="${esc(g.id)}"><button data-d="-1" aria-label="Kurangi">−</button>
+      <input inputmode="decimal" value="${v||""}" placeholder="0" aria-label="${esc(g.unit)} hari ini"><button data-d="1" aria-label="Tambah">+</button></div></div>`}).join("");
 }
 $("#chkList").onclick=e=>{
   const b=e.target.closest("button[data-id]"); if(!b) return;
@@ -865,7 +878,7 @@ $("#chkList").onclick=e=>{
   S.logT[key]=Date.now(); save(); renderToday(); renderCal();
 };
 function setProg(gid,val){
-  const key=k(cur); val=Math.max(0,Number(val)||0);
+  const key=k(cur); val=Math.max(0,Number(String(val).replace(",","."))||0);
   S.prog[key]=S.prog[key]||{};
   if(val) S.prog[key][gid]=val; else delete S.prog[key][gid];
   S.progT[key]=Date.now(); save();
@@ -873,7 +886,7 @@ function setProg(gid,val){
 $("#tqList").onclick=e=>{
   const b=e.target.closest("button[data-d]"); if(!b) return;
   const w=b.closest(".stepper"), inp=w.querySelector("input");
-  const v=Math.max(0,(Number(inp.value)||0)+Number(b.dataset.d)); inp.value=v||"";
+  const v=Math.max(0,(Number(inp.value.replace(",","."))||0)+Number(b.dataset.d)); inp.value=v||"";
   setProg(w.dataset.g,v); renderToday();
 };
 $("#tqList").addEventListener("input",e=>{const w=e.target.closest(".stepper"); if(w) setProg(w.dataset.g,e.target.value)});
@@ -886,7 +899,7 @@ $("#nextMonth").onclick=()=>{mon=new Date(mon.getFullYear(),mon.getMonth()+1,1);
 function renderCal(){
   $("#mLabel").textContent=mon.toLocaleDateString(LOC,{month:"long",year:"numeric"});
   const start=(mon.getDay()+6)%7, days=new Date(mon.getFullYear(),mon.getMonth()+1,0).getDate(), tk=k(today());
-  let h=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d=>`<div class="wd">${d}</div>`).join("");
+  let h=["Sen","Sel","Rab","Kam","Jum","Sab","Min"].map(d=>`<div class="wd">${d}</div>`).join("");
   for(let i=0;i<start;i++) h+=`<div></div>`;
   let full=0,sum=0,counted=0;
   for(let d=1;d<=days;d++){
@@ -895,7 +908,7 @@ function renderCal(){
     const lvl=fut||!n?0:pct>=1?4:pct>=.67?3:pct>=.34?2:1;
     if(!fut){counted++;sum+=pct;if(pct>=1)full++}
     const miss=!fut&&key!==tk&&fard().length&&!fardOk(key)&&n>0;
-    h+=`<button class="c l${lvl}${fut?" fut":""}${key===tk?" today":""}${key===k(cur)?" sel":""}" data-k="${key}" aria-label="${fmtLong(dt)}: ${n} of ${T}">${d}${miss?'<span class="dot"></span>':""}</button>`;
+    h+=`<button class="c l${lvl}${fut?" fut":""}${key===tk?" today":""}${key===k(cur)?" sel":""}" data-k="${key}" aria-label="${fmtLong(dt)}: ${n} dari ${T}">${d}${miss?'<span class="dot"></span>':""}</button>`;
   }
   $("#calGrid").innerHTML=h;
   $("#stFull").textContent=full;
@@ -918,26 +931,26 @@ function tStats(g){
   return {done,remain,daysLeft,perDay,expected,totalDays,started:t>=s,ended:t>e,basePerDay:g.total/totalDays};
 }
 function renderTargets(){
-  if(!S.targets.length){$("#tgList").innerHTML=`<div class="card muted"><em>No goals yet. Tap the button below to create one.</em></div>`;return}
+  if(!S.targets.length){$("#tgList").innerHTML=`<div class="card muted"><em>Belum ada target. Ketuk tombol di bawah untuk membuatnya.</em></div>`;return}
   $("#tgList").innerHTML=S.targets.map(g=>{
     const st=tStats(g), pct=Math.min(100,st.done/g.total*100), u=esc(g.unit);
     let pill;
-    if(st.done>=g.total) pill=`<span class="pill ok">Reached — alhamdulillah 🎉</span>`;
-    else if(!st.started) pill=`<span class="pill wait">Starts ${fmtShort(P(g.start))}</span>`;
-    else if(st.ended) pill=`<span class="pill late">Time is up · ${nf(st.remain)} ${u} short</span>`;
-    else if(st.done>=st.expected-1e-4) pill=`<span class="pill ok">On track</span>`;
-    else pill=`<span class="pill late">Behind by ${nf(Math.ceil(st.expected-st.done))} ${u}</span>`;
+    if(st.done>=g.total) pill=`<span class="pill ok">Tercapai — alhamdulillah 🎉</span>`;
+    else if(!st.started) pill=`<span class="pill wait">Mulai ${fmtShort(P(g.start))}</span>`;
+    else if(st.ended) pill=`<span class="pill late">Waktu habis · kurang ${nf(st.remain)} ${u}</span>`;
+    else if(st.done>=st.expected-1e-4) pill=`<span class="pill ok">Sesuai rencana</span>`;
+    else pill=`<span class="pill late">Tertinggal ${nf(Math.ceil(st.expected-st.done))} ${u}</span>`;
     return `<div class="card tg"><div style="display:flex;gap:8px;align-items:flex-start"><div style="flex:1"><h3>${esc(g.name)}</h3>
-      <div class="meta">${fmtShort(P(g.start))} – ${fmtShort(P(g.end))} · ${st.totalDays} days · ideal ${nf(Math.round(st.basePerDay*10)/10)} ${u}/day</div></div>
-      <button class="mini" data-edit="${esc(g.id)}">Edit</button></div>
+      <div class="meta">${fmtShort(P(g.start))} – ${fmtShort(P(g.end))} · ${st.totalDays} hari · idealnya ${nf(Math.round(st.basePerDay*10)/10)} ${u}/hari</div></div>
+      <button class="mini" data-edit="${esc(g.id)}">Ubah</button></div>
       <div class="progress"><i style="width:${pct}%"></i></div>
       <div class="nums"><span><b>${nf(st.done)}</b> / ${nf(g.total)} ${u} (${Math.floor(pct)}%)</span>
-      <span class="muted"><em>${st.ended?"":`${st.daysLeft} days left · need ${nf(Math.ceil(st.perDay))}/day`}</em></span></div>${pill}</div>`}).join("");
+      <span class="muted"><em>${st.ended?"":`sisa ${st.daysLeft} hari · perlu ${nf(Math.ceil(st.perDay))}/hari`}</em></span></div>${pill}</div>`}).join("");
 }
 let editing=null;
 function openTarget(g){
   editing=g?g.id:null;
-  $("#dTargetTitle").textContent=g?"Edit goal":"New goal";
+  $("#dTargetTitle").textContent=g?"Ubah target":"Target baru";
   $("#tgName").value=g?g.name:""; $("#tgTotal").value=g?g.total:""; $("#tgUnit").value=g?g.unit:"";
   $("#tgStart").value=g?g.start:k(today()); $("#tgEnd").value=g?g.end:`${today().getFullYear()}-12-31`;
   $("#delTarget").hidden=!g; $("#dTarget").showModal();
@@ -946,10 +959,10 @@ $("#addTarget").onclick=()=>openTarget(null);
 $("#tgList").onclick=e=>{const b=e.target.closest("[data-edit]"); if(b) openTarget(S.targets.find(g=>g.id===b.dataset.edit))};
 $("#cancelTarget").onclick=()=>$("#dTarget").close();
 const PRESETS={
-  quran2:{name:"Khatam Qur'an 2× in 2027",total:1208,unit:"pages",start:"2027-01-01",end:"2027-12-31"},
-  fast:{name:"Sunnah fasting",total:50,unit:"days"},
-  sadaqah:{name:"Daily sadaqah",total:365,unit:"times"},
-  hifz:{name:"Memorise a juz",total:20,unit:"pages"}
+  quran2:{name:"Khatam Al-Qur'an 2× di 2027",total:1208,unit:"halaman",start:"2027-01-01",end:"2027-12-31"},
+  fast:{name:"Puasa sunnah",total:50,unit:"hari"},
+  sadaqah:{name:"Sedekah harian",total:365,unit:"kali"},
+  hifz:{name:"Hafalan 1 juz",total:20,unit:"halaman"}
 };
 document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{
   const p=PRESETS[b.dataset.p]; $("#tgName").value=p.name; $("#tgTotal").value=p.total; $("#tgUnit").value=p.unit;
@@ -958,16 +971,16 @@ document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{
 $("#fTarget").onsubmit=e=>{
   e.preventDefault();
   const g={id:editing||uid(),name:$("#tgName").value.trim(),total:Number($("#tgTotal").value),unit:$("#tgUnit").value.trim(),start:$("#tgStart").value,end:$("#tgEnd").value};
-  if(!g.name||!(g.total>0)||!g.unit||!g.start||!g.end){toast("Please fill in every field");return}
-  if(g.end<g.start){toast("End date must be after the start date");return}
+  if(!g.name||!(g.total>0)||!g.unit||!g.start||!g.end){toast("Lengkapi semua kolom dulu ya");return}
+  if(g.end<g.start){toast("Tanggal selesai harus setelah tanggal mulai");return}
   const i=S.targets.findIndex(x=>x.id===g.id); if(i>=0) S.targets[i]=g; else S.targets.push(g);
-  S.targetsT=Date.now(); save(); $("#dTarget").close(); render(); toast("Goal saved");
+  S.targetsT=Date.now(); save(); $("#dTarget").close(); render(); toast("Target disimpan");
 };
 let delArm=false;
 $("#delTarget").onclick=()=>{
-  if(!delArm){delArm=true;$("#delTarget").textContent="Sure? Tap again";setTimeout(()=>{delArm=false;$("#delTarget").textContent="Delete"},3000);return}
+  if(!delArm){delArm=true;$("#delTarget").textContent="Yakin? Ketuk lagi";setTimeout(()=>{delArm=false;$("#delTarget").textContent="Hapus"},3000);return}
   S.targets=S.targets.filter(g=>g.id!==editing); S.targetsT=Date.now(); save();
-  delArm=false; $("#delTarget").textContent="Delete"; $("#dTarget").close(); render(); toast("Goal deleted");
+  delArm=false; $("#delTarget").textContent="Hapus"; $("#dTarget").close(); render(); toast("Target dihapus");
 };
 
 /* ===== DUAS & NOTES =====
@@ -992,19 +1005,19 @@ function noteHTML(body){
     flush();
     html+=`<p class="${/^(artinya|arti|meaning|terjemah)\s*[:·-]/i.test(ln)?"trn":""}">${inline(ln)}</p>`;
   }
-  flush(); return html||`<p class="muted"><em>Empty note</em></p>`;
+  flush(); return html||`<p class="muted"><em>Catatan kosong</em></p>`;
 }
 function renderDoa(){
   const bms=bookmarks(); if(doaCat!=="__all"&&!bms.includes(doaCat)) doaCat="__all";
-  $("#doaCats").innerHTML=[`<button data-c="__all" class="${doaCat==="__all"?"on":""}">All</button>`]
+  $("#doaCats").innerHTML=[`<button data-c="__all" class="${doaCat==="__all"?"on":""}">Semua</button>`]
     .concat(bms.map(l=>`<button data-c="${esc(l)}" class="${l===doaCat?"on":""}">${esc(l)}</button>`)).join("");
   const list=S.duas.filter(d=>doaCat==="__all"||(d.labels||[]).includes(doaCat));
-  if(!list.length){$("#doaList").innerHTML=`<div class="card muted empty"><em>No notes here yet. Tap “+ New note”.</em></div>`;return}
+  if(!list.length){$("#doaList").innerHTML=`<div class="card muted empty"><em>Belum ada catatan di sini. Ketuk “+ Catatan baru”.</em></div>`;return}
   $("#doaList").innerHTML=list.map(d=>`<div class="note${openNotes.has(d.id)?" open":""}" data-id="${esc(d.id)}">
-    <div class="nh"><h3 data-open="${esc(d.id)}">${esc(d.t)}</h3><span class="handle" aria-label="Drag to reorder" title="Drag to reorder">⋮⋮</span></div>
+    <div class="nh"><h3 data-open="${esc(d.id)}">${esc(d.t)}</h3><span class="handle" aria-label="Geser untuk mengurutkan" title="Geser untuk mengurutkan">⋮⋮</span></div>
     ${(d.labels||[]).length?`<div class="tags">${d.labels.map(l=>`<span class="tag sunnah">${esc(l)}</span>`).join("")}</div>`:""}
     <div class="nb" data-open="${esc(d.id)}">${noteHTML(d.body)}</div>
-    <div class="acts"><button class="mini" data-copy="${esc(d.id)}">Copy</button><button class="mini" data-edit-dua="${esc(d.id)}">Edit</button><span style="flex:1"></span><button class="mini" data-close="${esc(d.id)}">Close</button></div></div>`).join("");
+    <div class="acts"><button class="mini" data-copy="${esc(d.id)}">Salin</button><button class="mini" data-edit-dua="${esc(d.id)}">Ubah</button><span style="flex:1"></span><button class="mini" data-close="${esc(d.id)}">Tutup</button></div></div>`).join("");
 }
 $("#doaCats").onclick=e=>{const b=e.target.closest("[data-c]"); if(b){doaCat=b.dataset.c;renderDoa()}};
 $("#doaList").onclick=async e=>{
@@ -1012,7 +1025,7 @@ $("#doaList").onclick=async e=>{
   const ed=e.target.closest("[data-edit-dua]"); if(ed){openDua(S.duas.find(d=>d.id===ed.dataset.editDua));return}
   const cl=e.target.closest("[data-close]"); if(cl){openNotes.delete(cl.dataset.close);renderDoa();return}
   const cp=e.target.closest("[data-copy]"); if(cp){const d=S.duas.find(x=>x.id===cp.dataset.copy); if(!d) return;
-    try{await navigator.clipboard.writeText(d.t+"\n\n"+d.body);toast("Note copied")}catch(err){toast("Couldn't copy")} return}
+    try{await navigator.clipboard.writeText(d.t+"\n\n"+d.body);toast("Catatan disalin")}catch(err){toast("Gagal menyalin")} return}
   const op=e.target.closest("[data-open]"); if(op){const id=op.dataset.open; if(openNotes.has(id)&&op.tagName==="H3") openNotes.delete(id); else openNotes.add(id); renderDoa()}
 };
 /* drag-to-reorder (mouse & touch) */
@@ -1040,15 +1053,15 @@ function reorderNotes(ids){
   const pos=S.duas.map((d,i)=>ids.includes(d.id)?i:-1).filter(i=>i>=0), byId=Object.fromEntries(S.duas.map(d=>[d.id,d]));
   const before=pos.map(i=>S.duas[i].id).join();
   ids.forEach((id,j)=>{S.duas[pos[j]]=byId[id]});
-  if(before!==ids.join()){S.duasT=Date.now();save();toast("Order saved")}
+  if(before!==ids.join()){S.duasT=Date.now();save();toast("Urutan disimpan")}
 }
 makeSortable($("#doaList"),".note",reorderNotes);
 makeSortable($("#noteOrderList"),".pko",reorderNotes);
 $("#arrangeNotes").onclick=()=>{
   const list=S.duas.filter(d=>doaCat==="__all"||(d.labels||[]).includes(doaCat));
-  if(!list.length){toast("No notes to arrange");return}
-  $("#noteOrderHint").innerHTML=`<em>Drag ⋮⋮ to change the order${doaCat==="__all"?"":` within “${esc(doaCat)}”`}.</em>`;
-  $("#noteOrderList").innerHTML=list.map(d=>`<div class="pko" data-id="${esc(d.id)}"><span class="handle" aria-label="Drag to reorder">⋮⋮</span><b>${esc(d.t)}</b>${(d.labels||[]).length?`<small>${esc(d.labels.join(", "))}</small>`:""}</div>`).join("");
+  if(!list.length){toast("Belum ada catatan untuk diurutkan");return}
+  $("#noteOrderHint").innerHTML=`<em>Geser ⋮⋮ untuk mengubah urutan${doaCat==="__all"?"":` dalam “${esc(doaCat)}”`}.</em>`;
+  $("#noteOrderList").innerHTML=list.map(d=>`<div class="pko" data-id="${esc(d.id)}"><span class="handle" aria-label="Geser untuk mengurutkan">⋮⋮</span><b>${esc(d.t)}</b>${(d.labels||[]).length?`<small>${esc(d.labels.join(", "))}</small>`:""}</div>`).join("");
   $("#dNoteOrder").showModal();
 };
 $("#closeNoteOrder").onclick=()=>{$("#dNoteOrder").close();renderDoa()};
@@ -1056,11 +1069,11 @@ $("#closeNoteOrder").onclick=()=>{$("#dNoteOrder").close();renderDoa()};
 let editingDua=null, duLabels=[];
 function renderLabelChips(){
   const all=bookmarks(); duLabels.forEach(l=>{if(!all.includes(l))all.push(l)});
-  $("#duLabelChips").innerHTML=all.map(l=>`<button type="button" data-l="${esc(l)}" class="${duLabels.includes(l)?"on":""}">${esc(l)}</button>`).join("")||`<span class="small muted"><em>No bookmarks yet — add one below.</em></span>`;
+  $("#duLabelChips").innerHTML=all.map(l=>`<button type="button" data-l="${esc(l)}" class="${duLabels.includes(l)?"on":""}">${esc(l)}</button>`).join("")||`<span class="small muted"><em>Belum ada label — tambahkan di bawah.</em></span>`;
 }
 function openDua(d){
   editingDua=d?d.id:null;
-  $("#dDuaTitle").textContent=d?"Edit note":"New note";
+  $("#dDuaTitle").textContent=d?"Ubah catatan":"Catatan baru";
   $("#duTitle").value=d?d.t:""; $("#duBody").value=d?d.body||"":"";
   duLabels=d?[...(d.labels||[])]:(doaCat!=="__all"?[doaCat]:[]); $("#duNewBm").value="";
   $("#delDua").hidden=!d; renderLabelChips(); $("#dDua").showModal();
@@ -1075,30 +1088,30 @@ $("#fDua").onsubmit=e=>{
   e.preventDefault();
   const pending=$("#duNewBm").value.trim(); if(pending){$("#duAddBm").click()}
   const d={id:editingDua||"d-"+uid(),t:$("#duTitle").value.trim(),labels:[...duLabels],body:$("#duBody").value.replace(/\s+$/,"")};
-  if(!d.t){toast("Give the note a title");return}
+  if(!d.t){toast("Isi judul catatannya dulu ya");return}
   const i=S.duas.findIndex(x=>x.id===d.id); if(i>=0) S.duas[i]=d; else S.duas.push(d);
-  S.duasT=Date.now(); save(); openNotes.add(d.id); $("#dDua").close(); renderDoa(); toast("Note saved");
+  S.duasT=Date.now(); save(); openNotes.add(d.id); $("#dDua").close(); renderDoa(); toast("Catatan disimpan");
 };
 let delDuaArm=false;
 $("#delDua").onclick=()=>{
-  if(!delDuaArm){delDuaArm=true;$("#delDua").textContent="Sure? Tap again";setTimeout(()=>{delDuaArm=false;$("#delDua").textContent="Delete"},3000);return}
+  if(!delDuaArm){delDuaArm=true;$("#delDua").textContent="Yakin? Ketuk lagi";setTimeout(()=>{delDuaArm=false;$("#delDua").textContent="Hapus"},3000);return}
   S.duas=S.duas.filter(d=>d.id!==editingDua); S.duasT=Date.now(); save();
-  delDuaArm=false; $("#delDua").textContent="Delete"; $("#dDua").close(); renderDoa(); toast("Note deleted");
+  delDuaArm=false; $("#delDua").textContent="Hapus"; $("#dDua").close(); renderDoa(); toast("Catatan dihapus");
 };
 /* bookmark manager */
 function renderBmList(){
   S.bookmarks=bookmarks();
   $("#bmList").innerHTML=S.bookmarks.map(b=>{const n=S.duas.filter(d=>(d.labels||[]).includes(b)).length;
-    return `<div class="bm" data-id="${esc(b)}"><span class="handle" aria-label="Drag to reorder">⋮⋮</span><input value="${esc(b)}" aria-label="Bookmark name"><span class="n">${n} note${n===1?"":"s"}</span><button class="x" aria-label="Remove bookmark">✕</button></div>`}).join("")
-    ||`<p class="small muted"><em>No bookmarks yet.</em></p>`;
+    return `<div class="bm" data-id="${esc(b)}"><span class="handle" aria-label="Geser untuk mengurutkan">⋮⋮</span><input value="${esc(b)}" aria-label="Nama label"><span class="n">${n} catatan</span><button class="x" aria-label="Hapus label">✕</button></div>`}).join("")
+    ||`<p class="small muted"><em>Belum ada label.</em></p>`;
 }
 $("#manageBm").onclick=()=>{renderBmList();$("#dBm").showModal()};
 $("#closeBm").onclick=()=>{$("#dBm").close();renderDoa()};
-makeSortable($("#bmList"),".bm",ids=>{ if(ids.join()!==S.bookmarks.join()){S.bookmarks=ids;S.bookmarksT=Date.now();save();toast("Order saved")} });
+makeSortable($("#bmList"),".bm",ids=>{ if(ids.join()!==S.bookmarks.join()){S.bookmarks=ids;S.bookmarksT=Date.now();save();toast("Urutan disimpan")} });
 $("#bmList").addEventListener("change",e=>{
   const r=e.target.closest(".bm"); if(!r||e.target.tagName!=="INPUT") return;
   const old=r.dataset.id, nw=e.target.value.trim(); if(!S.bookmarks.includes(old)) return; if(!nw||nw===old){e.target.value=old;return}
-  if(S.bookmarks.includes(nw)){toast("That bookmark already exists");e.target.value=old;return}
+  if(S.bookmarks.includes(nw)){toast("Label itu sudah ada");e.target.value=old;return}
   S.bookmarks=S.bookmarks.map(b=>b===old?nw:b);
   S.duas.forEach(d=>{d.labels=(d.labels||[]).map(l=>l===old?nw:l)});
   if(doaCat===old) doaCat=nw;
@@ -1107,7 +1120,7 @@ $("#bmList").addEventListener("change",e=>{
 $("#bmList").addEventListener("click",e=>{
   const x=e.target.closest("button.x"); if(!x) return; const b=x.closest(".bm").dataset.id;
   S.bookmarks=S.bookmarks.filter(v=>v!==b); S.duas.forEach(d=>{d.labels=(d.labels||[]).filter(l=>l!==b)});
-  S.bookmarksT=S.duasT=Date.now(); save(); renderBmList(); toast("Bookmark removed — its notes are kept");
+  S.bookmarksT=S.duasT=Date.now(); save(); renderBmList(); toast("Label dihapus — catatannya tetap ada");
 });
 $("#bmAdd").onclick=()=>{if(addBmFromInput($("#bmNew"))) renderBmList()};
 $("#bmNew").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();$("#bmAdd").click()}});
@@ -1131,9 +1144,9 @@ $("#closePractices").onclick=()=>{$("#dPractices").close();render()};
 $("#closeSettings").onclick=()=>{$("#dSettings").close();render()};
 function renderItems(){
   $("#itemEditor").innerHTML=S.items.map((i,n)=>`<div class="itm" data-i="${n}">
-    <input value="${esc(i.name)}" aria-label="Practice name">
-    <select aria-label="Kind">${Object.entries({fard:"Fard prayer",sunnah:"Sunnah prayer",other:"Other"}).map(([v,t])=>`<option value="${v}"${i.k===v?" selected":""}>${t}</option>`).join("")}</select>
-    <button data-a="up" aria-label="Move up">↑</button><button data-a="down" aria-label="Move down">↓</button><button data-a="del" aria-label="Remove">✕</button></div>`).join("");
+    <input value="${esc(i.name)}" aria-label="Nama amalan">
+    <select aria-label="Jenis">${Object.entries({fard:"Sholat wajib",sunnah:"Sholat sunnah",other:"Lainnya"}).map(([v,t])=>`<option value="${v}"${i.k===v?" selected":""}>${t}</option>`).join("")}</select>
+    <button data-a="up" aria-label="Naikkan">↑</button><button data-a="down" aria-label="Turunkan">↓</button><button data-a="del" aria-label="Hapus">✕</button></div>`).join("");
 }
 $("#itemEditor").addEventListener("change",e=>{
   const r=e.target.closest(".itm"); if(!r) return; const it=S.items[+r.dataset.i];
@@ -1147,15 +1160,15 @@ $("#itemEditor").onclick=e=>{
   if(b.dataset.a==="del") S.items.splice(n,1);
   S.itemsT=Date.now(); save(); renderItems();
 };
-$("#addItem").onclick=()=>{S.items.push({id:"i-"+uid(),name:"New practice",k:"other",type:"s"});S.itemsT=Date.now();save();renderItems();
+$("#addItem").onclick=()=>{S.items.push({id:"i-"+uid(),name:"Amalan baru",k:"other",type:"s"});S.itemsT=Date.now();save();renderItems();
   const ins=$("#itemEditor").querySelectorAll("input"); ins[ins.length-1].select()};
 const dump=()=>JSON.stringify(S);
 $("#exportBtn").onclick=()=>{
   try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([dump()],{type:"application/json"}));
-    a.download=`backup-${k(today())}.json`;document.body.appendChild(a);a.click();a.remove();toast("Backup downloaded")}
-  catch(e){toast("Download failed — use Copy data")}
+    a.download=`cadangan-${k(today())}.json`;document.body.appendChild(a);a.click();a.remove();toast("Cadangan diunduh")}
+  catch(e){toast("Gagal mengunduh — pakai Salin data")}
 };
-$("#copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText(dump());toast("Data copied")}catch(e){$("#pasteData").value=dump();toast("Copy it from the text box")}};
+$("#copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText(dump());toast("Data disalin")}catch(e){$("#pasteData").value=dump();toast("Salin dari kotak teks")}};
 function restore(txt){
   try{const d=JSON.parse(txt); if(!d||typeof d!=="object"||!("log" in d)) throw 0;
     S=normalize(d); const now=Date.now();
@@ -1163,8 +1176,8 @@ function restore(txt){
     S.habitsT=now; S.bookmarksT=now;
     for(const x in S) if(/^(tx|tk)_[a-z0-9]+$/.test(x)||/^jn_\d{4}-\d{2}-\d{2}$/.test(x)) S[x+"T"]=now;
     for(const x in S.log) S.logT[x]=now; for(const x in S.prog) S.progT[x]=now;
-    save(); render(); renderItems(); toast("Data restored")}
-  catch(e){toast("That backup isn't valid")}
+    save(); render(); renderItems(); toast("Data dipulihkan")}
+  catch(e){toast("Data cadangan tidak valid")}
 }
 $("#importFile").onchange=e=>{const f=e.target.files[0]; if(!f) return; f.text().then(restore); e.target.value=""};
 $("#pasteBtn").onclick=()=>restore($("#pasteData").value);
@@ -1180,14 +1193,14 @@ function setChip(st,msg){
   syncState=st; syncMsg=msg||"";
   const c=$("#syncChip"); c.hidden=!syncOn();
   c.className="sync-chip"+(st==="err"?" err":st==="busy"?" busy":"");
-  c.textContent=st==="ok"?"☁︎ Synced":st==="busy"?"☁︎ Syncing…":"☁︎ Not synced";
+  c.textContent=st==="ok"?"☁︎ Tersinkron":st==="busy"?"☁︎ Menyinkronkan…":"☁︎ Gagal sinkron";
   c.title=msg; renderSyncInfo();
 }
 function renderSyncInfo(){
   const i=$("#syncInfo"); $("#syncOff").hidden=!syncOn();
-  if(!syncOn()){i.innerHTML="<em>Not connected.</em>";i.style.color="var(--muted)";return}
-  const last=SC.last?new Date(SC.last).toLocaleString(LOC,{dateStyle:"medium",timeStyle:"short"}):"never";
-  i.textContent=syncState==="err"?("Sync failed: "+syncMsg):("Connected · last synced "+last);
+  if(!syncOn()){i.innerHTML="<em>Belum terhubung.</em>";i.style.color="var(--muted)";return}
+  const last=SC.last?new Date(SC.last).toLocaleString(LOC,{dateStyle:"medium",timeStyle:"short"}):"belum pernah";
+  i.textContent=syncState==="err"?("Sinkronisasi gagal: "+syncMsg):("Terhubung · terakhir sinkron "+last);
   i.style.color=syncState==="err"?"var(--warn)":"var(--accent)";
 }
 async function doSync(){
@@ -1197,24 +1210,24 @@ async function doSync(){
   try{
     const r=await fetch(SC.url,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({k:SC.key,state:S})});
     const txt=await r.text(); let j;
-    try{j=JSON.parse(txt)}catch(e){throw new Error("Unexpected reply. Check the Web App access is set to Anyone.")}
-    if(!j.ok) throw new Error(j.err==="kunci"?"Secret key doesn't match KUNCI in Apps Script.":(j.err||"Server refused."));
+    try{j=JSON.parse(txt)}catch(e){throw new Error("Balasan tidak dikenali. Pastikan akses Web App diatur ke Anyone.")}
+    if(!j.ok) throw new Error(j.err==="kunci"?"Kunci rahasia tidak sama dengan KUNCI di Apps Script.":(/^Set KUNCI/.test(j.err)?"Ganti KUNCI di Apps Script dulu.":j.err||"Ditolak server."));
     S=normalize(mergeState(j.state,S));
     try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
     SC.last=Date.now(); saveSC(); setChip("ok"); render();
   }catch(e){
-    setChip("err",e.name==="TypeError"?"Can't reach Google. Check your connection and the Web App URL.":e.message);
+    setChip("err",e.name==="TypeError"?"Tidak bisa menghubungi Google. Cek koneksi dan URL Web App.":e.message);
   }finally{ syncing=false; if(again){again=false;doSync()} }
 }
 $("#syncChip").onclick=()=>{ if(syncState==="err") $("#openSettings").click(); else doSync() };
 $("#fSync").onsubmit=e=>{
   e.preventDefault();
   const url=$("#syncUrl").value.trim(), key=$("#syncKey").value;
-  if(!/^https:\/\/script\.google(usercontent)?\.com\//.test(url)){toast("URL must start with https://script.google.com/");return}
-  if(!key){toast("Enter your secret key");return}
+  if(!/^https:\/\/script\.google(usercontent)?\.com\//.test(url)){toast("URL harus diawali https://script.google.com/");return}
+  if(!key){toast("Isi kunci rahasiamu");return}
   SC={url,key,last:SC.url===url?SC.last:0}; saveSC(); doSync();
 };
-$("#syncOff").onclick=()=>{SC={};saveSC();$("#syncUrl").value="";$("#syncKey").value="";setChip("idle");toast("Disconnected. Data on this device is kept.")};
+$("#syncOff").onclick=()=>{SC={};saveSC();$("#syncUrl").value="";$("#syncKey").value="";setChip("idle");toast("Terputus. Data di perangkat ini tetap ada.")};
 $("#openSettings").onclick=()=>{ $("#syncUrl").value=SC.url||""; $("#syncKey").value=SC.key||""; renderSyncInfo(); openSettingsBase() };
 if(syncOn()){ setChip("ok"); doSync() } else renderSyncInfo();
 document.addEventListener("visibilitychange",()=>{ if(!document.hidden){ render(); if(syncOn()) doSync() } });
@@ -1244,10 +1257,10 @@ function balances(){
 function monthsLeft(due){const t=today(),d=P(due);if(d<t) return 0;return Math.max(1,(d.getFullYear()-t.getFullYear())*12+(d.getMonth()-t.getMonth())+(d.getDate()>=t.getDate()?1:0))}
 $("#mPrev").onclick=()=>{mMon=new Date(mMon.getFullYear(),mMon.getMonth()-1,1);renderMoney()};
 $("#mNext").onclick=()=>{mMon=new Date(mMon.getFullYear(),mMon.getMonth()+1,1);renderMoney()};
-function setHide(v){hideAmt=v;pref.set("hideAmt",v?"1":"0");$("#mHide").textContent=v?"👁 Show":"👁 Hide";renderMoney()}
+function setHide(v){hideAmt=v;pref.set("hideAmt",v?"1":"0");$("#mHide").textContent=v?"👁 Lihat":"👁 Tutup";renderMoney()}
 $("#mHide").onclick=()=>setHide(!hideAmt);
 function renderMoney(){
-  $("#mHide").textContent=hideAmt?"👁 Show":"👁 Hide";
+  $("#mHide").textContent=hideAmt?"👁 Lihat":"👁 Tutup";
   $("#mMonLabel").textContent=mMon.toLocaleDateString(LOC,{month:"long",year:"numeric"});
   const ym=`${mMon.getFullYear()}-${pad(mMon.getMonth()+1)}`, all=txList(), month=all.filter(x=>x.d&&x.d.startsWith(ym));
   const bal=balances(), total=Object.values(bal).reduce((s,v)=>s+v,0);
@@ -1259,18 +1272,18 @@ function renderMoney(){
     const v=bal[p.id]||0, col=PCOL[p.color||0]||PCOL[0]; let g="";
     if(p.target>0){
       const pct=Math.max(0,Math.min(100,v/p.target*100)), rem=Math.max(0,p.target-v);
-      let line=rem<=0?"Goal reached 🎉":`${Math.floor(pct)}% of ${rp(p.target)}`;
-      if(rem>0&&p.due){const m=monthsLeft(p.due); line+=m?` · ${rp(Math.ceil(rem/m))}/mo`:" · past due"}
+      let line=rem<=0?"Target tercapai 🎉":`${Math.floor(pct)}% dari ${rp(p.target)}`;
+      if(rem>0&&p.due){const m=monthsLeft(p.due); line+=m?` · ${rp(Math.ceil(rem/m))}/bln`:" · lewat tenggat"}
       g=`<div class="progress"><i style="width:${pct}%"></i></div><div class="goal">${line}</div>`;
     }
     return `<button class="pk" style="--pc:${col}" data-pk="${esc(p.id)}"><span class="nm">${esc(p.name)}</span><span class="bal ${v<0?"neg":""}">${rp(v)}</span>${g}</button>`;
-  }).join("")+`<button class="pk add" id="addPocket">+ New pocket</button>`;
+  }).join("")+`<button class="pk add" id="addPocket">+ Kantong baru</button>`;
   // categories
   const byCat={}; month.filter(x=>x.t==="exp").forEach(x=>byCat[x.c]=(byCat[x.c]||0)+(+x.a||0));
   const rows=Object.entries(byCat).sort((a,b)=>b[1]-a[1]), max=rows.length?rows[0][1]:0;
   $("#catBars").innerHTML=rows.length?rows.map(([cid,v])=>{const c=catById("exp",cid);
-    return `<div class="r"><span>${c?esc(c.e+" "+c.n):"Uncategorised"}</span><div class="progress"><i style="width:${max?v/max*100:0}%;background:var(--warn)"></i></div><span style="width:auto;min-width:46px">${exp?Math.round(v/exp*100):0}%</span></div>`}).join("")
-    :`<p class="small muted" style="margin:0"><em>No spending logged this month.</em></p>`;
+    return `<div class="r"><span>${c?esc(c.e+" "+c.n):"Tanpa kategori"}</span><div class="progress"><i style="width:${max?v/max*100:0}%;background:var(--warn)"></i></div><span style="width:auto;min-width:46px">${exp?Math.round(v/exp*100):0}%</span></div>`}).join("")
+    :`<p class="small muted" style="margin:0"><em>Belum ada pengeluaran bulan ini.</em></p>`;
   // transactions
   const days={}; month.forEach(x=>(days[x.d]=days[x.d]||[]).push(x));
   const keys=Object.keys(days).sort().reverse();
@@ -1282,21 +1295,21 @@ function renderMoney(){
       const pk=pocketById(x.p), to=pocketById(x.to);
       let ic,title,sub,amt,cls;
       if(x.t==="trf"){ic="⇄";title=x.n||"Transfer";sub=`${pk?pk.name:"—"} → ${to?to.name:"—"}`;amt=rp(x.a);cls=""}
-      else{const c=catById(x.t,x.c); ic=c?c.e:"•"; title=x.n||(c?c.n:"Uncategorised"); sub=(x.n&&c?c.n+" · ":"")+(pk?pk.name:"—");
+      else{const c=catById(x.t,x.c); ic=c?c.e:"•"; title=x.n||(c?c.n:"Tanpa kategori"); sub=(x.n&&c?c.n+" · ":"")+(pk?pk.name:"—");
         amt=(x.t==="inc"?"+":"−")+rp(x.a).replace("−",""); cls=x.t==="inc"?"pos":"neg"}
       return `<button class="tx" data-tx="${esc(x.id)}"><span class="ic">${esc(ic)}</span><span class="mid"><b>${esc(title)}</b><span>${esc(sub)}</span></span><span class="amt ${cls}">${amt}</span></button>`}).join("")}</div>`}).join("")
-    :`<div class="card muted empty"><em>No transactions in ${esc(mMon.toLocaleDateString(LOC,{month:"long"}))}. Tap + to add one.</em></div>`;
+    :`<div class="card muted empty"><em>Belum ada transaksi di bulan ${esc(mMon.toLocaleDateString(LOC,{month:"long"}))}. Ketuk + untuk menambah.</em></div>`;
 }
 function renderPkOrder(){
   const bal=balances();
-  $("#pkOrderList").innerHTML=S.money.pockets.map(p=>`<div class="pko" data-id="${esc(p.id)}"><span class="handle" aria-label="Drag to reorder">⋮⋮</span><span class="dot" style="background:${PCOL[p.color||0]}"></span><b>${esc(p.name)}</b><span class="v">${rp(bal[p.id]||0)}</span></div>`).join("");
+  $("#pkOrderList").innerHTML=S.money.pockets.map(p=>`<div class="pko" data-id="${esc(p.id)}"><span class="handle" aria-label="Geser untuk mengurutkan">⋮⋮</span><span class="dot" style="background:${PCOL[p.color||0]}"></span><b>${esc(p.name)}</b><span class="v">${rp(bal[p.id]||0)}</span></div>`).join("");
 }
 $("#arrangePk").onclick=()=>{renderPkOrder();$("#dPkOrder").showModal()};
 $("#closePkOrder").onclick=()=>{$("#dPkOrder").close();renderMoney()};
 $("#pocketGrid").onclick=e=>{const b=e.target.closest("[data-pk]"); if(b) openPocket(pocketById(b.dataset.pk)); else if(e.target.closest("#addPocket")) openPocket(null)};
 makeSortable($("#pkOrderList"),".pko",ids=>{
   const by=Object.fromEntries(S.money.pockets.map(p=>[p.id,p]));
-  if(ids.join()!==S.money.pockets.map(p=>p.id).join()){S.money.pockets=ids.map(id=>by[id]).filter(Boolean);S.moneyT=Date.now();save();toast("Order saved")}
+  if(ids.join()!==S.money.pockets.map(p=>p.id).join()){S.money.pockets=ids.map(id=>by[id]).filter(Boolean);S.moneyT=Date.now();save();toast("Urutan disimpan")}
 });
 $("#txList").onclick=e=>{const b=e.target.closest("[data-tx]"); if(b) openTx(S["tx_"+b.dataset.tx])};
 
@@ -1309,14 +1322,14 @@ function fillPocketSelect(sel,val){sel.innerHTML=S.money.pockets.map(p=>`<option
 function renderTxForm(){
   document.querySelectorAll("#txType button").forEach(b=>b.classList.toggle("on",b.dataset.t===txType));
   $("#txCatWrap").hidden=txType==="trf"; $("#txToWrap").hidden=txType!=="trf";
-  $("#txPLabel").textContent=txType==="inc"?"Into pocket":"From pocket";
+  $("#txPLabel").textContent=txType==="inc"?"Ke kantong":"Dari kantong";
   const cats=S.money.cats[txType]||[];
   if(txType!=="trf"&&!cats.some(c=>c.id===txCat)) txCat=cats[0]?cats[0].id:null;
   $("#txCats").innerHTML=cats.map(c=>`<button type="button" data-c="${esc(c.id)}" class="${c.id===txCat?"on":""}">${esc(c.e)} ${esc(c.n)}</button>`).join("");
 }
 function openTx(x){
   txEdit=x?x.id:null; txType=x?x.t:"exp"; txCat=x?x.c:null;
-  $("#dTxTitle").textContent=x?"Edit transaction":"New transaction";
+  $("#dTxTitle").textContent=x?"Ubah transaksi":"Transaksi baru";
   $("#txAmt").value=x?fmtIn(x.a):"";
   fillPocketSelect($("#txPocket"),x?x.p:S.money.pockets[0]?.id);
   fillPocketSelect($("#txTo"),x?x.to:(S.money.pockets[1]||S.money.pockets[0])?.id);
@@ -1326,59 +1339,59 @@ function openTx(x){
   $("#delTx").hidden=!x; renderTxForm(); $("#dTx").showModal();
   if(!x) setTimeout(()=>$("#txAmt").focus(),50);
 }
-$("#addTx").onclick=()=>{ if(!S.money.pockets.length){toast("Create a pocket first");openPocket(null);return} openTx(null) };
+$("#addTx").onclick=()=>{ if(!S.money.pockets.length){toast("Buat kantong dulu ya");openPocket(null);return} openTx(null) };
 $("#txType").onclick=e=>{const b=e.target.closest("[data-t]"); if(b){txType=b.dataset.t; renderTxForm()}};
 $("#txCats").onclick=e=>{const b=e.target.closest("[data-c]"); if(b){txCat=b.dataset.c; renderTxForm()}};
 $("#cancelTx").onclick=()=>$("#dTx").close();
 $("#fTx").onsubmit=e=>{
   e.preventDefault();
   const a=parseAmt($("#txAmt").value);
-  if(!(a>0)){toast("Enter an amount");return}
+  if(!(a>0)){toast("Isi nominalnya dulu ya");return}
   const x={id:txEdit||uid(),t:txType,a,p:$("#txPocket").value,d:$("#txDate").value,n:$("#txNote").value.trim(),ts:txEdit&&S["tx_"+txEdit]?S["tx_"+txEdit].ts:Date.now()};
-  if(!x.d){toast("Pick a date");return}
-  if(txType==="trf"){x.to=$("#txTo").value; if(x.to===x.p){toast("Choose two different pockets");return}}
+  if(!x.d){toast("Pilih tanggal dulu ya");return}
+  if(txType==="trf"){x.to=$("#txTo").value; if(x.to===x.p){toast("Pilih dua kantong yang berbeda");return}}
   else x.c=txCat;
   putTx(x); $("#dTx").close();
   if(!x.d.startsWith(`${mMon.getFullYear()}-${pad(mMon.getMonth()+1)}`)) mMon=new Date(P(x.d).getFullYear(),P(x.d).getMonth(),1);
-  renderMoney(); toast(txEdit?"Updated":"Saved");
+  renderMoney(); toast(txEdit?"Diperbarui":"Tersimpan");
 };
 let delTxArm=false;
 $("#delTx").onclick=()=>{
-  if(!delTxArm){delTxArm=true;$("#delTx").textContent="Sure? Tap again";setTimeout(()=>{delTxArm=false;$("#delTx").textContent="Delete"},3000);return}
-  removeTx(txEdit); delTxArm=false; $("#delTx").textContent="Delete"; $("#dTx").close(); renderMoney(); toast("Deleted");
+  if(!delTxArm){delTxArm=true;$("#delTx").textContent="Yakin? Ketuk lagi";setTimeout(()=>{delTxArm=false;$("#delTx").textContent="Hapus"},3000);return}
+  removeTx(txEdit); delTxArm=false; $("#delTx").textContent="Hapus"; $("#dTx").close(); renderMoney(); toast("Transaksi dihapus");
 };
 
 /* pocket dialog */
 let pkEdit=null, pkColor=0;
-function renderSwatches(){$("#pkColors").innerHTML=PCOL.map((c,i)=>`<button type="button" data-i="${i}" class="${i===pkColor?"on":""}" style="background:${c}" aria-label="Colour ${i+1}"></button>`).join("")}
+function renderSwatches(){$("#pkColors").innerHTML=PCOL.map((c,i)=>`<button type="button" data-i="${i}" class="${i===pkColor?"on":""}" style="background:${c}" aria-label="Warna ${i+1}"></button>`).join("")}
 $("#pkColors").onclick=e=>{const b=e.target.closest("[data-i]"); if(b){pkColor=+b.dataset.i; renderSwatches()}};
 function openPocket(p){
   pkEdit=p?p.id:null; pkColor=p?(p.color||0):S.money.pockets.length%PCOL.length;
-  $("#dPocketTitle").textContent=p?"Edit pocket":"New pocket";
+  $("#dPocketTitle").textContent=p?"Ubah kantong":"Kantong baru";
   $("#pkName").value=p?p.name:""; $("#pkInit").value=p?fmtIn(p.initial):"";
   $("#pkTarget").value=p?fmtIn(p.target):""; $("#pkDue").value=p?p.due||"":"";
   const info=$("#pkInfo");
   if(p){const v=balances()[p.id]||0, n=txList().filter(x=>x.p===p.id||x.to===p.id).length;
-    info.hidden=false; info.innerHTML=`Current balance <b>${rp(v,true)}</b> · ${n} transaction${n===1?"":"s"}`}
+    info.hidden=false; info.innerHTML=`Saldo saat ini <b>${rp(v,true)}</b> · ${n} transaksi`}
   else info.hidden=true;
   $("#delPocket").hidden=!p; renderSwatches(); $("#dPocket").showModal();
 }
 $("#cancelPocket").onclick=()=>$("#dPocket").close();
 $("#fPocket").onsubmit=e=>{
   e.preventDefault();
-  const name=$("#pkName").value.trim(); if(!name){toast("Give the pocket a name");return}
+  const name=$("#pkName").value.trim(); if(!name){toast("Isi nama kantongnya dulu ya");return}
   const p={id:pkEdit||"p-"+uid(),name,color:pkColor,initial:parseAmt($("#pkInit").value),target:parseAmt($("#pkTarget").value)||0,due:$("#pkDue").value||""};
   const i=S.money.pockets.findIndex(x=>x.id===p.id); if(i>=0) S.money.pockets[i]=p; else S.money.pockets.push(p);
-  S.moneyT=Date.now(); save(); $("#dPocket").close(); renderMoney(); toast("Pocket saved");
+  S.moneyT=Date.now(); save(); $("#dPocket").close(); renderMoney(); toast("Kantong disimpan");
 };
 let delPkArm=false;
 $("#delPocket").onclick=()=>{
   const used=txList().some(x=>x.p===pkEdit||x.to===pkEdit);
-  if(used){toast("This pocket has transactions — move or delete them first");return}
-  if(S.money.pockets.length<=1){toast("Keep at least one pocket");return}
-  if(!delPkArm){delPkArm=true;$("#delPocket").textContent="Sure? Tap again";setTimeout(()=>{delPkArm=false;$("#delPocket").textContent="Delete"},3000);return}
+  if(used){toast("Kantong ini punya transaksi — pindahkan atau hapus dulu");return}
+  if(S.money.pockets.length<=1){toast("Minimal harus ada satu kantong");return}
+  if(!delPkArm){delPkArm=true;$("#delPocket").textContent="Yakin? Ketuk lagi";setTimeout(()=>{delPkArm=false;$("#delPocket").textContent="Hapus"},3000);return}
   S.money.pockets=S.money.pockets.filter(p=>p.id!==pkEdit); S.moneyT=Date.now(); save();
-  delPkArm=false; $("#delPocket").textContent="Delete"; $("#dPocket").close(); renderMoney(); toast("Pocket deleted");
+  delPkArm=false; $("#delPocket").textContent="Hapus"; $("#dPocket").close(); renderMoney(); toast("Kantong dihapus");
 };
 
 /* categories dialog */
@@ -1386,8 +1399,8 @@ let catType="exp";
 function renderCatEditor(){
   document.querySelectorAll("#catType button").forEach(b=>b.classList.toggle("on",b.dataset.t===catType));
   $("#catEditor").innerHTML=(S.money.cats[catType]||[]).map((c,i)=>`<div class="catrow" data-i="${i}">
-    <input class="e" value="${esc(c.e)}" aria-label="Emoji" maxlength="4"><input class="n" value="${esc(c.n)}" aria-label="Category name">
-    <button data-a="up" aria-label="Move up">↑</button><button data-a="del" aria-label="Remove">✕</button></div>`).join("");
+    <input class="e" value="${esc(c.e)}" aria-label="Emoji" maxlength="4"><input class="n" value="${esc(c.n)}" aria-label="Nama kategori">
+    <button data-a="up" aria-label="Naikkan">↑</button><button data-a="del" aria-label="Hapus">✕</button></div>`).join("");
 }
 $("#editCats").onclick=()=>{catType="exp";renderCatEditor();$("#dCats").showModal()};
 $("#catType").onclick=e=>{const b=e.target.closest("[data-t]"); if(b){catType=b.dataset.t;renderCatEditor()}};
@@ -1402,7 +1415,7 @@ $("#catEditor").onclick=e=>{
   if(b.dataset.a==="del") L.splice(i,1);
   S.moneyT=Date.now(); save(); renderCatEditor();
 };
-$("#addCat").onclick=()=>{S.money.cats[catType].push({id:"c-"+uid(),e:"•",n:"New category"});S.moneyT=Date.now();save();renderCatEditor();
+$("#addCat").onclick=()=>{S.money.cats[catType].push({id:"c-"+uid(),e:"•",n:"Kategori baru"});S.moneyT=Date.now();save();renderCatEditor();
   const ins=$("#catEditor").querySelectorAll("input.n"); ins[ins.length-1].select()};
 $("#closeCats").onclick=()=>{$("#dCats").close();renderMoney()};
 
@@ -1413,7 +1426,7 @@ let pDay=today();
 const taskList=()=>{const o=[];for(const key in S) if(/^tk_[a-z0-9]+$/.test(key)&&S[key]&&typeof S[key]==="object") o.push(S[key]);return o};
 function putTask(x){S["tk_"+x.id]=x;S["tk_"+x.id+"T"]=Date.now();save()}
 function removeTask(id){S["tk_"+id]=null;S["tk_"+id+"T"]=Date.now();save()}
-const fmtDue=ds=>ds?P(ds).toLocaleDateString(LOC,{weekday:"short",day:"numeric",month:"short"}):"No date";
+const fmtDue=ds=>ds?P(ds).toLocaleDateString(LOC,{weekday:"short",day:"numeric",month:"short"}):"Tanpa tanggal";
 function tasksFor(day){ // tasks shown on a given day
   const dk=k(day), tk=k(today()), isT=dk===tk;
   return taskList().filter(x=>{
@@ -1426,7 +1439,7 @@ function tasksFor(day){ // tasks shown on a given day
 function taskRow(x){
   const tk=k(today()), late=!x.done&&x.due&&x.due<tk;
   return `<div class="task" data-done="${x.done?1:0}" data-tk="${esc(x.id)}"><span class="box" data-toggle="${esc(x.id)}" role="checkbox" aria-checked="${!!x.done}" tabindex="0">✓</span>
-    <button class="tt" data-edit-task="${esc(x.id)}"><b>${esc(x.t)}</b><span class="${late?"late":""}">${late?"Overdue · "+fmtDue(x.due):x.due?fmtDue(x.due):"No date"}${x.n?" · "+esc(x.n):""}</span></button></div>`;
+    <button class="tt" data-edit-task="${esc(x.id)}"><b>${esc(x.t)}</b><span class="${late?"late":""}">${late?"Terlambat · "+fmtDue(x.due):x.due?fmtDue(x.due):"Tanpa tanggal"}${x.n?" · "+esc(x.n):""}</span></button></div>`;
 }
 function toggleTask(id){const x=S["tk_"+id]; if(!x) return; x.done=!x.done; x.doneAt=x.done?k(today()):""; putTask(x)}
 /* habits */
@@ -1439,17 +1452,17 @@ function renderPlanner(){
   const dk=k(pDay), tk=k(today());
   $("#plDate").textContent=fmtLong(pDay); $("#plHijri").textContent=hijri(pDay); $("#plToday").hidden=dk===tk;
   const list=tasksFor(pDay);
-  $("#taskList").innerHTML=list.length?list.map(taskRow).join(""):`<p class="small muted" style="margin:8px 2px 10px"><em>Nothing planned${dk===tk?" for today":""}. Add a task above.</em></p>`;
+  $("#taskList").innerHTML=list.length?list.map(taskRow).join(""):`<p class="small muted" style="margin:8px 2px 10px"><em>Belum ada tugas${dk===tk?" hari ini":""}. Tambahkan di atas.</em></p>`;
   const up=taskList().filter(x=>!x.done&&x.due&&x.due>dk).sort((a,b)=>a.due<b.due?-1:1);
-  $("#upWrap").hidden=!up.length; $("#upSum").textContent=`Upcoming (${up.length})`;
+  $("#upWrap").hidden=!up.length; $("#upSum").textContent=`Berikutnya (${up.length})`;
   $("#upList").innerHTML=up.map(taskRow).join("");
   $("#habitList").innerHTML=S.habits.length?S.habits.map(h=>{
     const v=habitVal(h,dk), done=habitDone(h,dk), wk=h.freq&&h.freq!=="daily"?Number(h.freq.slice(1)):0;
-    const info=(wk?`${weekCount(h,pDay)}/${wk} this week`:(()=>{const s=habitStreak(h);return s?`🔥 ${s} day${s>1?"s":""}`:"daily"})())+(h.type==="count"?` · goal ${h.goal}/day`:"");
-    const ctl=h.type==="count"?`<div class="stepper" data-h="${esc(h.id)}"><button data-d="-1" aria-label="Less">−</button><input inputmode="numeric" value="${v||""}" placeholder="0" aria-label="${esc(h.n)}"><button data-d="1" aria-label="More">+</button></div>`
+    const info=(wk?`${weekCount(h,pDay)}/${wk} minggu ini`:(()=>{const s=habitStreak(h);return s?`🔥 ${s} hari`:"setiap hari"})())+(h.type==="count"?` · target ${h.goal}/hari`:"");
+    const ctl=h.type==="count"?`<div class="stepper" data-h="${esc(h.id)}"><button data-d="-1" aria-label="Kurangi">−</button><input inputmode="numeric" value="${v||""}" placeholder="0" aria-label="${esc(h.n)}"><button data-d="1" aria-label="Tambah">+</button></div>`
       :`<span class="box" data-hcheck="${esc(h.id)}" role="checkbox" aria-checked="${done}" tabindex="0">✓</span>`;
     return `<div class="habit" data-done="${done?1:0}"><span class="em">${esc(h.e||"•")}</span><div class="hn"><b>${esc(h.n)}</b><span>${info}</span></div>${ctl}</div>`}).join("")
-    :`<p class="small muted"><em>No habits yet. Tap Manage to add one.</em></p>`;
+    :`<p class="small muted"><em>Belum ada kebiasaan. Ketuk Atur untuk menambah.</em></p>`;
   const jt=$("#journal"); if(document.activeElement!==jt) jt.value=(S["jn_"+dk]&&S["jn_"+dk].t)||"";
   $("#jSaved").textContent="";
 }
@@ -1473,25 +1486,25 @@ $("#v-planner").addEventListener("keydown",e=>{if((e.key===" "||e.key==="Enter")
 $("#habitList").addEventListener("change",e=>{const w=e.target.closest(".stepper[data-h]"); if(!w) return; const h=S.habits.find(x=>x.id===w.dataset.h); setHabit(h,k(pDay),Math.max(0,parseInt(e.target.value)||0)); setTimeout(renderPlanner,0)});
 let jTimer=null;
 $("#journal").addEventListener("input",()=>{clearTimeout(jTimer); $("#jSaved").textContent="…"; jTimer=setTimeout(()=>{
-  const dk=k(pDay), v=$("#journal").value; S["jn_"+dk]=v.trim()?{t:v}:null; S["jn_"+dk+"T"]=Date.now(); save(); $("#jSaved").textContent="Saved"},700)});
+  const dk=k(pDay), v=$("#journal").value; S["jn_"+dk]=v.trim()?{t:v}:null; S["jn_"+dk+"T"]=Date.now(); save(); $("#jSaved").textContent="Tersimpan"},700)});
 /* task dialog */
 let taskEdit=null;
 function openTask(x){ if(!x) return; taskEdit=x.id; $("#tkTitle").value=x.t; $("#tkDue").value=x.due||""; $("#tkNote").value=x.n||""; $("#dTask").showModal() }
 $("#tkNoDate").onclick=()=>{$("#tkDue").value=""};
 $("#cancelTask").onclick=()=>$("#dTask").close();
-$("#fTask").onsubmit=e=>{e.preventDefault(); const x=S["tk_"+taskEdit]; if(!x) return; const v=$("#tkTitle").value.trim(); if(!v){toast("Task can't be empty");return}
-  x.t=v; x.due=$("#tkDue").value; x.n=$("#tkNote").value.trim(); putTask(x); $("#dTask").close(); render(); toast("Task saved")};
+$("#fTask").onsubmit=e=>{e.preventDefault(); const x=S["tk_"+taskEdit]; if(!x) return; const v=$("#tkTitle").value.trim(); if(!v){toast("Tugas tidak boleh kosong");return}
+  x.t=v; x.due=$("#tkDue").value; x.n=$("#tkNote").value.trim(); putTask(x); $("#dTask").close(); render(); toast("Tugas disimpan")};
 let delTaskArm=false;
-$("#delTask").onclick=()=>{ if(!delTaskArm){delTaskArm=true;$("#delTask").textContent="Sure? Tap again";setTimeout(()=>{delTaskArm=false;$("#delTask").textContent="Delete"},3000);return}
-  removeTask(taskEdit); delTaskArm=false; $("#delTask").textContent="Delete"; $("#dTask").close(); render(); toast("Task deleted")};
+$("#delTask").onclick=()=>{ if(!delTaskArm){delTaskArm=true;$("#delTask").textContent="Yakin? Ketuk lagi";setTimeout(()=>{delTaskArm=false;$("#delTask").textContent="Hapus"},3000);return}
+  removeTask(taskEdit); delTaskArm=false; $("#delTask").textContent="Hapus"; $("#dTask").close(); render(); toast("Tugas dihapus")};
 /* habit manager */
-const FREQ=[["daily","Every day"],["w1","1× a week"],["w2","2× a week"],["w3","3× a week"],["w4","4× a week"],["w5","5× a week"],["w6","6× a week"]];
+const FREQ=[["daily","Setiap hari"],["w1","1× seminggu"],["w2","2× seminggu"],["w3","3× seminggu"],["w4","4× seminggu"],["w5","5× seminggu"],["w6","6× seminggu"]];
 function renderHabitEditor(){
   $("#habitEditor").innerHTML=S.habits.map((h,i)=>`<div class="hbrow" data-i="${i}">
-    <input class="e" value="${esc(h.e||"")}" maxlength="4" aria-label="Emoji"><input class="n" value="${esc(h.n)}" aria-label="Habit name"><button data-a="del" aria-label="Remove">✕</button>
-    <div class="opts"><select class="ty" aria-label="Type"><option value="check"${h.type!=="count"?" selected":""}>Check</option><option value="count"${h.type==="count"?" selected":""}>Count</option></select>
-    ${h.type==="count"?`<input class="g" type="number" min="1" value="${h.goal||1}" aria-label="Daily goal" title="Daily goal">`:""}
-    <select class="fq" aria-label="Frequency">${FREQ.map(([v,l])=>`<option value="${v}"${(h.freq||"daily")===v?" selected":""}>${l}</option>`).join("")}</select></div></div>`).join("");
+    <input class="e" value="${esc(h.e||"")}" maxlength="4" aria-label="Emoji"><input class="n" value="${esc(h.n)}" aria-label="Nama kebiasaan"><button data-a="del" aria-label="Hapus">✕</button>
+    <div class="opts"><select class="ty" aria-label="Tipe"><option value="check"${h.type!=="count"?" selected":""}>Centang</option><option value="count"${h.type==="count"?" selected":""}>Hitung</option></select>
+    ${h.type==="count"?`<input class="g" type="number" min="1" value="${h.goal||1}" aria-label="Target harian" title="Target harian">`:""}
+    <select class="fq" aria-label="Frekuensi">${FREQ.map(([v,l])=>`<option value="${v}"${(h.freq||"daily")===v?" selected":""}>${l}</option>`).join("")}</select></div></div>`).join("");
 }
 $("#manageHabits").onclick=()=>{renderHabitEditor();$("#dHabits").showModal()};
 $("#habitEditor").addEventListener("change",e=>{
@@ -1504,25 +1517,25 @@ $("#habitEditor").addEventListener("change",e=>{
   S.habitsT=Date.now(); save();
 });
 $("#habitEditor").onclick=e=>{const b=e.target.closest("button[data-a=del]"); if(!b) return; S.habits.splice(+b.closest(".hbrow").dataset.i,1); S.habitsT=Date.now(); save(); renderHabitEditor()};
-$("#addHabit").onclick=()=>{S.habits.push({id:"h"+uid(),e:"✨",n:"New habit",type:"check",goal:1,freq:"daily"});S.habitsT=Date.now();save();renderHabitEditor();
+$("#addHabit").onclick=()=>{S.habits.push({id:"h"+uid(),e:"✨",n:"Kebiasaan baru",type:"check",goal:1,freq:"daily"});S.habitsT=Date.now();save();renderHabitEditor();
   const ins=$("#habitEditor").querySelectorAll("input.n"); ins[ins.length-1].select()};
 $("#closeHabits").onclick=()=>{$("#dHabits").close();render()};
 
 /* ===== HOME ===== */
-const QUOTES=["small steps, every day.","do what you can, with what you have.","progress, not perfection.","the most beloved deeds are the consistent ones, even if small."];
+const QUOTES=["langkah kecil, setiap hari.","lakukan yang kamu bisa, dengan yang kamu punya.","yang penting maju, tidak harus sempurna.","amalan yang paling dicintai Allah adalah yang konsisten, walaupun sedikit."];
 function renderHome(){
   const t=today(), tk=k(t), hr=new Date().getHours();
-  $("#hiLine").textContent=(hr<11?"Good morning":hr<15?"Good afternoon":hr<18?"Good evening":"Good night")+(USER_NAME?", "+USER_NAME:"");
+  $("#hiLine").textContent=(hr<11?"Selamat pagi":hr<15?"Selamat siang":hr<18?"Selamat sore":"Selamat malam")+(USER_NAME?", "+USER_NAME:"");
   $("#hiDate").textContent=fmtLong(t)+" · "+hijri(t);
   // ibadah
   const ap=S.items, n=dayDone(tk), st=fardStreak();
   $("#hIb").textContent=`${n}/${ap.length}`; $("#hIbBar").style.width=(ap.length?n/ap.length*100:0)+"%";
-  $("#hIbSub").textContent=st?`🔥 ${st}-day fard streak`:"logged today";
+  $("#hIbSub").textContent=st?`🔥 ${st} hari wajib lengkap`:"tercatat hari ini";
   // planner
   const tl=tasksFor(t), open=tl.filter(x=>!x.done), hd=S.habits.filter(h=>habitDone(h,tk)).length;
-  $("#hPlSub").textContent=`${open.length} to do · habits ${hd}/${S.habits.length}`;
-  $("#hTasks").innerHTML=open.length?open.slice(0,4).map(taskRow).join("")+(open.length>4?`<p class="small muted" style="margin:6px 2px 0"><em>+${open.length-4} more</em></p>`:"")
-    :`<p class="small muted" style="margin:0"><em>${tl.length?"All tasks done — alhamdulillah ✨":"No tasks for today."}</em></p>`;
+  $("#hPlSub").textContent=`${open.length} tugas · kebiasaan ${hd}/${S.habits.length}`;
+  $("#hTasks").innerHTML=open.length?open.slice(0,4).map(taskRow).join("")+(open.length>4?`<p class="small muted" style="margin:6px 2px 0"><em>+${open.length-4} lagi</em></p>`:"")
+    :`<p class="small muted" style="margin:0"><em>${tl.length?"Semua tugas selesai — alhamdulillah ✨":"Tidak ada tugas hari ini."}</em></p>`;
   // money
   const ym=tk.slice(0,7), all=txList();
   const bal=Object.values(balances()).reduce((s,v)=>s+v,0);
@@ -1532,7 +1545,7 @@ function renderHome(){
   $("#hMonth").textContent=rp(sum(x=>x.t==="exp"&&x.d&&x.d.startsWith(ym)));
   $("#hInc").textContent=rp(sum(x=>x.t==="inc"&&x.d&&x.d.startsWith(ym)));
   // goals
-  $("#hGoals").innerHTML=goalLines(4)||`<p class="small muted" style="margin:0"><em>No goals yet.</em></p>`;
+  $("#hGoals").innerHTML=goalLines(4)||`<p class="small muted" style="margin:0"><em>Belum ada target.</em></p>`;
   $("#hQuote").textContent=QUOTES[(t.getDate())%QUOTES.length];
 }
 function goalLines(limit){
@@ -1548,11 +1561,11 @@ document.querySelectorAll(".hcard").forEach(c=>c.addEventListener("click",e=>{
 }));
 function renderSaveGoals(){
   const bal=balances(), list=S.money.pockets.filter(p=>p.target>0);
-  $("#saveGoals").innerHTML=list.length?`<div class="sec-row"><h2 class="sec">Savings goals <i>· from Money pockets</i></h2></div>`+list.map(p=>{
+  $("#saveGoals").innerHTML=list.length?`<div class="sec-row"><h2 class="sec">Target tabungan <i>· dari kantong Keuangan</i></h2></div>`+list.map(p=>{
     const v=bal[p.id]||0, pct=Math.max(0,Math.min(100,v/p.target*100)), rem=Math.max(0,p.target-v), m=p.due?monthsLeft(p.due):0;
-    return `<div class="card tg" data-go-money="1" style="cursor:pointer"><h3>${esc(p.name)}</h3><div class="meta">${p.due?"by "+fmtShort(P(p.due)):"no deadline"}${rem>0&&m?` · ${rp(Math.ceil(rem/m))}/month needed`:""}</div>
+    return `<div class="card tg" data-go-money="1" style="cursor:pointer"><h3>${esc(p.name)}</h3><div class="meta">${p.due?"sebelum "+fmtShort(P(p.due)):"tanpa tenggat"}${rem>0&&m?` · ${rp(Math.ceil(rem/m))}/bulan yang dibutuhkan`:""}</div>
       <div class="progress"><i style="width:${pct}%;background:${PCOL[p.color||0]}"></i></div>
-      <div class="nums"><span><b>${rp(v)}</b> / ${rp(p.target)} (${Math.floor(pct)}%)</span></div>${rem<=0?'<span class="pill ok">Reached — alhamdulillah 🎉</span>':""}</div>`}).join(""):"";
+      <div class="nums"><span><b>${rp(v)}</b> / ${rp(p.target)} (${Math.floor(pct)}%)</span></div>${rem<=0?'<span class="pill ok">Tercapai — alhamdulillah 🎉</span>':""}</div>`}).join(""):"";
 }
 $("#saveGoals").onclick=e=>{if(e.target.closest("[data-go-money]")) show("money")};
 

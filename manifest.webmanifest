@@ -1,7 +1,8 @@
 {
   "name": "",
   "short_name": "",
-  "description": "consistency over intensity. little by little, day by day.",
+  "description": "konsisten lebih penting daripada intensitas. sedikit demi sedikit, hari demi hari.",
+  "lang": "id",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
