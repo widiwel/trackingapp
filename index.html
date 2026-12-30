@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="utf-8">
+<html lang="id" class="locked"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1F2A44">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -33,13 +34,21 @@ html,body,button,a,input,select,textarea,label,[role=checkbox]{touch-action:mani
 html,body{margin:0}
 [hidden]{display:none!important}
 body{background:var(--bg);color:var(--fg);font-family:var(--f);font-size:16px;line-height:1.5;
-  padding-top:env(safe-area-inset-top,0px);padding-bottom:calc(96px + env(safe-area-inset-bottom,0px));-webkit-font-smoothing:antialiased}
+  padding-top:0;padding-bottom:calc(96px + env(safe-area-inset-bottom,0px));-webkit-font-smoothing:antialiased}
 .wrap{max-width:640px;margin:0 auto;padding:0 16px}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--sand);outline-offset:2px}
 em,.it{font-style:italic}
 
-header.app{display:flex;align-items:center;gap:8px;padding:12px 0 6px}
+/* wave header: the waves stay at the bottom, whatever the notch height */
+header.app{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:30;margin:0 -16px 14px;padding:calc(env(safe-area-inset-top,0px) + 14px) 18px 38px 20px;border-radius:0 0 26px 26px;box-shadow:0 6px 18px rgba(31,42,68,.2);
+  background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%2090%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%2066C70%2040%20130%2092%20215%2066S340%2026%20400%2050V90H0Z%22%20fill%3D%22%238F7433%22/%3E%3Cpath%20d%3D%22M0%2076C80%2052%20140%2098%20225%2074S345%2040%20400%2062V90H0Z%22%20fill%3D%22%23C6A75E%22/%3E%3Cpath%20d%3D%22M0%2086C90%2066%20150%20100%20240%2083S350%2058%20400%2076V91H0Z%22%20fill%3D%22%23E8DCC8%22/%3E%3C/svg%3E") bottom/100% 94px no-repeat,linear-gradient(110deg,#1F2A44,#2A3960)}
+header.app .brand h1{font-size:1.4rem;color:#FBF6EC}
+header.app .brand h1 i{color:#E9CB7E}
+header.app .icon-btn{color:#1F2A44;background:rgba(251,246,236,.94)}
+header.app .sync-chip{background:#E9CB7E;color:#1F2A44}
+header.app .sync-chip.err{background:#FFFDF9;color:#A63D2F}
+header.app .sync-chip.busy{background:#E8DCC8;color:#1F2A44}
 .brand{flex:1;min-width:0}
 .brand h1{font-weight:800;font-size:1.12rem;letter-spacing:-.01em;margin:0;color:var(--title);line-height:1.2}
 .brand h1 i{font-weight:500;color:var(--sand-ink)}
@@ -161,6 +170,22 @@ h2.sec i{text-transform:none;letter-spacing:0;font-weight:500;font-size:.85rem}
 body.no-lat .lat,body.no-tr .tr{display:none}
 
 dialog{border:0;border-radius:20px;padding:0;width:min(560px,94vw);max-height:88vh;background:var(--card);color:var(--fg)}
+/* PIN lock: everything except the PIN screen is hidden while locked */
+html.locked body>*:not(#dPin){display:none!important}
+#dPin{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border-radius:0;background:var(--bg);margin:0;inset:0}
+#dPin .in{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;box-sizing:border-box}
+#dPin img{width:84px;height:84px;border-radius:20px}
+#dPin h2{margin:0;font-size:1.25rem;color:var(--title);outline:0}
+#pinMsg{margin:0;min-height:2.8em;max-width:300px;color:var(--muted);font-size:.9rem}
+#pinMsg.bad{color:var(--warn);font-weight:700}
+#pinDots{display:flex;gap:14px}
+#pinDots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--accent);box-sizing:border-box}
+#pinDots i.on{background:var(--accent)}
+#pinPad{display:grid;grid-template-columns:repeat(3,72px);gap:12px}
+#pinPad button{height:60px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:1.4rem;font-weight:700;touch-action:manipulation}
+#pinPad button:active{background:var(--accent-soft)}
+#pinPad button.t{font-size:.85rem;border-color:transparent;background:transparent}
+#pinForgot{border:0;background:none;color:var(--sand-ink);font-weight:700;font-size:.85rem;padding:8px}
 dialog::backdrop{background:rgba(20,28,47,.5)}
 .dlg{padding:18px}
 .dlg h2.t{font-weight:800;margin:0 0 4px;font-size:1.3rem;letter-spacing:-.01em}
@@ -287,6 +312,7 @@ dialog.tall{max-height:94vh}
 .pk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 12px 12px 14px;text-align:left;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:2px;min-height:96px}
 .pk::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--pc)}
 .pk .nm{font-weight:700;font-size:.9rem;line-height:1.25}
+.pk .bank{font-size:.7rem;color:var(--muted);font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:-1px}
 .pk .bal{font-weight:800;font-size:1.08rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .pk .goal{font-size:.72rem;color:var(--muted);font-style:italic;margin-top:auto}
 .pk .progress{height:6px;margin:6px 0 4px}
@@ -549,6 +575,9 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
 <dialog id="dPocket"><form class="dlg f" id="fPocket" method="dialog">
   <h2 class="t" id="dPocketTitle" tabindex="-1" autofocus>Kantong baru</h2>
   <label for="pkName">Nama kantong</label><input id="pkName" required placeholder="mis. Dana darurat, Umroh, Belanja bulanan">
+  <label for="pkBank">Disimpan di <span class="muted" style="font-weight:400">· bank / e-wallet / tunai</span></label><input id="pkBank" list="pkBankList" autocomplete="off" placeholder="mis. BCA, Jago, GoPay, Tunai">
+  <datalist id="pkBankList"></datalist>
+  <p class="small muted" style="margin:4px 0 0"><em>Cukup namanya — jangan tulis nomor rekening atau PIN di sini.</em></p>
   <label>Warna</label><div class="swatches" id="pkColors"></div>
   <label for="pkInit">Saldo awal</label><input id="pkInit" class="amt" inputmode="numeric" autocomplete="off" placeholder="Rp 0">
   <p class="small muted" style="margin:6px 0 0"><em>Target untuk kantong ini (opsional):</em></p>
@@ -619,13 +648,18 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
 
 <dialog id="dSettings"><div class="dlg">
   <h2 class="t" tabindex="-1" autofocus>Pengaturan</h2>
-  <p class="small muted" style="margin:0"><em>Versi 1.4</em></p>
+  <p class="small muted" style="margin:0"><em>Versi 1.9</em></p>
+
+  <h2 class="sec">Kunci PIN</h2>
+  <p class="small muted" style="margin-top:0"><em>PIN berlaku untuk perangkat ini saja. App terkunci lagi setelah ditinggal lebih dari 2 menit.</em></p>
+  <div class="row-actions" style="flex-wrap:wrap"><button class="btn ghost" id="pinChange">Ganti PIN</button><button class="btn ghost" id="pinLock">Kunci sekarang</button></div>
 
   <h2 class="sec">Sinkronisasi Google Sheets</h2>
   <p class="small muted" style="margin-top:0"><em>Tempel URL Web App dari Apps Script dan kunci rahasia yang sama dengan <code>KUNCI</code>. Lakukan di setiap perangkat.</em></p>
   <form class="f" id="fSync" style="margin:0">
     <label for="syncUrl">URL Web App</label><input id="syncUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off">
-    <label for="syncKey">Kunci rahasia</label><input id="syncKey" type="password" autocomplete="off" placeholder="kunci rahasiamu">
+    <label for="syncKey">Kunci rahasia</label><input id="syncKey" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="kunci rahasiamu">
+    <label class="small muted" style="display:flex;align-items:center;gap:6px;font-weight:400;margin-top:6px"><input type="checkbox" id="syncShow" style="width:auto"> tampilkan kunci</label>
     <div class="row-actions" style="flex-wrap:wrap">
       <button class="btn" type="submit">Simpan &amp; sinkronkan</button>
       <button class="btn danger" type="button" id="syncOff" hidden>Putuskan</button>
@@ -647,15 +681,25 @@ input.amt{font-size:1.6rem!important;font-weight:800;letter-spacing:-.02em;font-
   <div class="row-actions" style="margin-top:20px"><button class="btn block" id="closeSettings">Selesai</button></div>
 </div></dialog>
 
+<dialog id="dPin" aria-labelledby="pinTitle"><div class="in">
+  <img src="icon-180.png" alt="">
+  <h2 id="pinTitle" tabindex="-1" autofocus></h2>
+  <div id="pinDots" role="img" aria-label="PIN"></div>
+  <p id="pinMsg" role="status"></p>
+  <div id="pinPad"><button type="button" data-n="1">1</button><button type="button" data-n="2">2</button><button type="button" data-n="3">3</button><button type="button" data-n="4">4</button><button type="button" data-n="5">5</button><button type="button" data-n="6">6</button><button type="button" data-n="7">7</button><button type="button" data-n="8">8</button><button type="button" data-n="9">9</button><button type="button" class="t" id="pinCancel" hidden>Batal</button><span id="pinGap"></span><button type="button" data-n="0">0</button><button type="button" class="t" data-del aria-label="Hapus angka">⌫</button></div>
+  <button type="button" id="pinForgot" hidden>Lupa PIN?</button>
+</div></dialog>
+
 <div class="toast" id="toast"></div>
 
 <script>
 /* ===== NAMA — isi di antara tanda kutip =====
    APP_NAME  = nama aplikasi (judul di atas & nama tab)
    USER_NAME = nama panggilan untuk sapaan, contoh: "Selamat pagi, Budi" */
-const APP_NAME = "WEL";
-const USER_NAME = "WEL";
-const APP_DESC = "konsisten lebih penting daripada intensitas.<br>sedikit demi sedikit, hari demi hari.";
+const APP_NAME = "WEL<i>Lived</i>";
+const ICON_NAME = "WEL"; // nama di bawah ikon HP (iPhone); Android memakai manifest.webmanifest
+const USER_NAME = "Widi";
+const APP_DESC = "menjalani hidup dengan baik,<br>sehari demi sehari.";
 
 /* ===== STARTER DUAS =====
    Only used the first time the app opens. After that, add & edit duas inside the app (Duas tab). */
@@ -818,7 +862,7 @@ function hijri(d){try{return new Intl.DateTimeFormat("id-u-ca-islamic-umalqura",
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),1800)}
 const uid=()=>Math.random().toString(36).slice(2,9);
 $("#appName").innerHTML=APP_NAME; document.title=$("#appName").textContent;
-{const m=$('meta[name="apple-mobile-web-app-title"]'); if(APP_NAME) m.content=document.title; else m.remove()}
+{const m=$('meta[name="apple-mobile-web-app-title"]'); if(ICON_NAME) m.content=ICON_NAME; else m.remove()}
  $("#appDesc").innerHTML=APP_DESC;
 
 /* ===== DAY LOGIC ===== */
@@ -1222,11 +1266,12 @@ async function doSync(){
 $("#syncChip").onclick=()=>{ if(syncState==="err") $("#openSettings").click(); else doSync() };
 $("#fSync").onsubmit=e=>{
   e.preventDefault();
-  const url=$("#syncUrl").value.trim(), key=$("#syncKey").value;
+  const url=$("#syncUrl").value.trim(), key=$("#syncKey").value.trim();
   if(!/^https:\/\/script\.google(usercontent)?\.com\//.test(url)){toast("URL harus diawali https://script.google.com/");return}
   if(!key){toast("Isi kunci rahasiamu");return}
   SC={url,key,last:SC.url===url?SC.last:0}; saveSC(); doSync();
 };
+$("#syncShow").onchange=e=>{$("#syncKey").type=e.target.checked?"text":"password"};
 $("#syncOff").onclick=()=>{SC={};saveSC();$("#syncUrl").value="";$("#syncKey").value="";setChip("idle");toast("Terputus. Data di perangkat ini tetap ada.")};
 $("#openSettings").onclick=()=>{ $("#syncUrl").value=SC.url||""; $("#syncKey").value=SC.key||""; renderSyncInfo(); openSettingsBase() };
 if(syncOn()){ setChip("ok"); doSync() } else renderSyncInfo();
@@ -1276,7 +1321,7 @@ function renderMoney(){
       if(rem>0&&p.due){const m=monthsLeft(p.due); line+=m?` · ${rp(Math.ceil(rem/m))}/bln`:" · lewat tenggat"}
       g=`<div class="progress"><i style="width:${pct}%"></i></div><div class="goal">${line}</div>`;
     }
-    return `<button class="pk" style="--pc:${col}" data-pk="${esc(p.id)}"><span class="nm">${esc(p.name)}</span><span class="bal ${v<0?"neg":""}">${rp(v)}</span>${g}</button>`;
+    return `<button class="pk" style="--pc:${col}" data-pk="${esc(p.id)}"><span class="nm">${esc(p.name)}</span>${p.bank?`<span class="bank">disimpan di ${esc(p.bank)}</span>`:""}<span class="bal ${v<0?"neg":""}">${rp(v)}</span>${g}</button>`;
   }).join("")+`<button class="pk add" id="addPocket">+ Kantong baru</button>`;
   // categories
   const byCat={}; month.filter(x=>x.t==="exp").forEach(x=>byCat[x.c]=(byCat[x.c]||0)+(+x.a||0));
@@ -1302,7 +1347,7 @@ function renderMoney(){
 }
 function renderPkOrder(){
   const bal=balances();
-  $("#pkOrderList").innerHTML=S.money.pockets.map(p=>`<div class="pko" data-id="${esc(p.id)}"><span class="handle" aria-label="Geser untuk mengurutkan">⋮⋮</span><span class="dot" style="background:${PCOL[p.color||0]}"></span><b>${esc(p.name)}</b><span class="v">${rp(bal[p.id]||0)}</span></div>`).join("");
+  $("#pkOrderList").innerHTML=S.money.pockets.map(p=>`<div class="pko" data-id="${esc(p.id)}"><span class="handle" aria-label="Geser untuk mengurutkan">⋮⋮</span><span class="dot" style="background:${PCOL[p.color||0]}"></span><b>${esc(p.name)}</b>${p.bank?`<small>${esc(p.bank)}</small>`:""}<span class="v">${rp(bal[p.id]||0)}</span></div>`).join("");
 }
 $("#arrangePk").onclick=()=>{renderPkOrder();$("#dPkOrder").showModal()};
 $("#closePkOrder").onclick=()=>{$("#dPkOrder").close();renderMoney()};
@@ -1318,7 +1363,8 @@ document.querySelectorAll("#txAmt,#pkInit,#pkTarget").forEach(inp=>inp.addEventL
 
 /* transaction dialog */
 let txEdit=null, txType="exp", txCat=null;
-function fillPocketSelect(sel,val){sel.innerHTML=S.money.pockets.map(p=>`<option value="${esc(p.id)}"${p.id===val?" selected":""}>${esc(p.name)}</option>`).join("")}
+const BANKS=["BCA","Mandiri","BRI","BNI","BSI","BTN","CIMB Niaga","Permata","Jago","SeaBank","GoPay","OVO","DANA","ShopeePay","Tunai"];
+function fillPocketSelect(sel,val){sel.innerHTML=S.money.pockets.map(p=>`<option value="${esc(p.id)}"${p.id===val?" selected":""}>${esc(p.name)}${p.bank?" · "+esc(p.bank):""}</option>`).join("")}
 function renderTxForm(){
   document.querySelectorAll("#txType button").forEach(b=>b.classList.toggle("on",b.dataset.t===txType));
   $("#txCatWrap").hidden=txType==="trf"; $("#txToWrap").hidden=txType!=="trf";
@@ -1370,6 +1416,8 @@ function openPocket(p){
   $("#dPocketTitle").textContent=p?"Ubah kantong":"Kantong baru";
   $("#pkName").value=p?p.name:""; $("#pkInit").value=p?fmtIn(p.initial):"";
   $("#pkTarget").value=p?fmtIn(p.target):""; $("#pkDue").value=p?p.due||"":"";
+  $("#pkBank").value=p?p.bank||"":"";
+  $("#pkBankList").innerHTML=[...new Set([...S.money.pockets.map(x=>(x.bank||"").trim()).filter(Boolean),...BANKS])].map(b=>`<option value="${esc(b)}">`).join("");
   const info=$("#pkInfo");
   if(p){const v=balances()[p.id]||0, n=txList().filter(x=>x.p===p.id||x.to===p.id).length;
     info.hidden=false; info.innerHTML=`Saldo saat ini <b>${rp(v,true)}</b> · ${n} transaksi`}
@@ -1380,7 +1428,8 @@ $("#cancelPocket").onclick=()=>$("#dPocket").close();
 $("#fPocket").onsubmit=e=>{
   e.preventDefault();
   const name=$("#pkName").value.trim(); if(!name){toast("Isi nama kantongnya dulu ya");return}
-  const p={id:pkEdit||"p-"+uid(),name,color:pkColor,initial:parseAmt($("#pkInit").value),target:parseAmt($("#pkTarget").value)||0,due:$("#pkDue").value||""};
+  const p={id:pkEdit||"p-"+uid(),name,color:pkColor,initial:parseAmt($("#pkInit").value),target:parseAmt($("#pkTarget").value)||0,due:$("#pkDue").value||"",bank:$("#pkBank").value.trim()};
+  if(!p.bank) delete p.bank;
   const i=S.money.pockets.findIndex(x=>x.id===p.id); if(i>=0) S.money.pockets[i]=p; else S.money.pockets.push(p);
   S.moneyT=Date.now(); save(); $("#dPocket").close(); renderMoney(); toast("Kantong disimpan");
 };
@@ -1580,5 +1629,89 @@ function render(){
   if(sec==="goals"){renderTargets();renderSaveGoals()}
 }
 show("home");
+
+/* ===== PIN LOCK =====
+   Screen lock for this device. Only a salted hash of the PIN is stored, never the PIN itself;
+   it isn't part of the backup or the Google Sheet. */
+const PIN_LEN=4, RELOCK_MS=120000;
+// a PIN made in version 1.5 has 6 digits: it still opens the app once, then a 4-digit one is requested
+const pinLen=()=>{const c=pinRec(); return (pinMode==="enter"||pinMode==="old")&&c?(c.len||6):PIN_LEN};
+let pinMode="", pinBuf="", pinFirst="", pinBusy=false, pinHiddenAt=0, pinTimer=0;
+const pinRec=()=>{try{return JSON.parse(pref.get("pin"))}catch(e){return null}};
+const pinTry=()=>{try{return JSON.parse(pref.get("pintry"))||{n:0,until:0}}catch(e){return {n:0,until:0}}};
+const toHex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
+async function pinHash(pin,salt){
+  const key=await crypto.subtle.importKey("raw",new TextEncoder().encode(pin),"PBKDF2",false,["deriveBits"]);
+  return toHex(await crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:new TextEncoder().encode(salt),iterations:200000},key,256));
+}
+const PIN_TXT={
+  enter:[()=>"Halo"+(USER_NAME?", "+USER_NAME:""),"Masukkan PIN untuk membuka."],
+  set:[()=>"Buat PIN","Pilih 4 angka yang mudah kamu ingat."],
+  confirm:[()=>"Ulangi PIN","Masukkan PIN yang sama sekali lagi."],
+  old:[()=>"PIN lama","Masukkan PIN yang sekarang."]
+};
+function pinSay(m,bad){$("#pinMsg").textContent=m;$("#pinMsg").classList.toggle("bad",!!bad)}
+function pinDots(){const n=pinLen(), box=$("#pinDots"); if(box.children.length!==n) box.innerHTML="<i></i>".repeat(n); document.querySelectorAll("#pinDots i").forEach((d,i)=>d.classList.toggle("on",i<pinBuf.length))}
+function pinShow(mode,msg,bad){
+  pinMode=mode; pinBuf=""; pinDots(); clearInterval(pinTimer);
+  $("#pinTitle").textContent=PIN_TXT[mode][0](); pinSay(msg||PIN_TXT[mode][1],bad);
+  const locked=document.documentElement.classList.contains("locked");
+  $("#pinCancel").hidden=locked; $("#pinGap").hidden=!locked; $("#pinForgot").hidden=mode!=="enter";
+  if(!$("#dPin").open) $("#dPin").showModal();
+  if(mode==="enter"||mode==="old") pinWait();
+}
+function pinWait(){ // pause after repeated wrong PINs
+  const left=()=>Math.ceil((pinTry().until-Date.now())/1000);
+  if(left()<=0) return false;
+  const tick=()=>{const s=left(); if(s<=0){clearInterval(pinTimer);pinSay(PIN_TXT[pinMode][1])} else pinSay(`Terlalu banyak salah. Coba lagi dalam ${s} detik.`,true)};
+  clearInterval(pinTimer); tick(); pinTimer=setInterval(tick,1000); return true;
+}
+function pinClose(){pinMode="";pinBuf="";pinFirst="";clearInterval(pinTimer);document.documentElement.classList.remove("locked");$("#dPin").close();render()}
+function lockApp(){document.documentElement.classList.add("locked"); pinFirst=""; if($("#dPin").open) $("#dPin").close(); pinShow(pinRec()?"enter":"set")}
+async function pinDone(){
+  const v=pinBuf, mode=pinMode;
+  if(mode==="set"){pinFirst=v;pinShow("confirm");return}
+  if(mode==="confirm"){
+    if(v!==pinFirst){pinFirst="";pinShow("set","PIN-nya tidak sama. Buat lagi dari awal ya.",true);return}
+    const salt=toHex(crypto.getRandomValues(new Uint8Array(16)));
+    pref.set("pin",JSON.stringify({salt,len:PIN_LEN,hash:await pinHash(v,salt)})); pref.set("pintry","");
+    pinClose(); toast("PIN disimpan"); return;
+  }
+  const rec=pinRec(), ok=rec&&(await pinHash(v,rec.salt))===rec.hash;
+  if(ok){pref.set("pintry",""); if(mode==="old") pinShow("set","Pilih 4 angka baru."); else if((rec.len||6)!==PIN_LEN) pinShow("set","Sekarang PIN cukup 4 angka. Buat yang baru ya."); else pinClose(); return}
+  const t=pinTry(); t.n++; if(t.n>=5) t.until=Date.now()+30000*Math.pow(2,Math.min(t.n-5,5));
+  pref.set("pintry",JSON.stringify(t)); pinShow(mode,"PIN salah. Coba lagi.",true);
+}
+async function pinKey(n){
+  if(pinBusy||!pinMode) return;
+  if(n==="del"){pinBuf=pinBuf.slice(0,-1);pinDots();return}
+  if((pinMode==="enter"||pinMode==="old")&&pinTry().until>Date.now()) return;
+  if(pinBuf.length>=pinLen()) return;
+  pinBuf+=n; pinDots();
+  if(pinBuf.length===pinLen()){pinBusy=true; try{await new Promise(r=>setTimeout(r,120)); await pinDone()} finally{pinBusy=false}}
+}
+$("#pinPad").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; if("del" in b.dataset) pinKey("del"); else if(b.dataset.n) pinKey(b.dataset.n)});
+$("#dPin").addEventListener("keydown",e=>{ if(/^[0-9]$/.test(e.key)){e.preventDefault();pinKey(e.key)} else if(e.key==="Backspace"){e.preventDefault();pinKey("del")} else if(e.key==="Escape") e.preventDefault() });
+$("#dPin").addEventListener("cancel",e=>e.preventDefault());
+$("#dPin").addEventListener("close",()=>{ if(document.documentElement.classList.contains("locked")) setTimeout(()=>{ if(!$("#dPin").open) pinShow(pinRec()?"enter":"set") },0) });
+$("#pinCancel").onclick=()=>pinClose();
+$("#pinForgot").onclick=()=>{
+  if(SC.key){
+    const v=prompt("Masukkan kunci rahasia sinkronisasi (KUNCI) untuk membuat PIN baru:"); if(v===null) return;
+    if(v.trim()===SC.key){pref.set("pintry","");pinShow("set","Kunci cocok. Pilih 4 angka baru.")} else pinSay("Kunci rahasianya tidak cocok.",true);
+    return;
+  }
+  const v=prompt("Sinkronisasi belum aktif di perangkat ini, jadi PIN hanya bisa diatur ulang dengan MENGHAPUS semua catatan di perangkat ini.\n\nKetik HAPUS untuk melanjutkan:");
+  if(v===null||v.trim()!=="HAPUS") return;
+  try{Object.keys(localStorage).filter(x=>x.startsWith("my-steps-")).forEach(x=>localStorage.removeItem(x))}catch(e){}
+  location.reload();
+};
+$("#pinChange").onclick=()=>{$("#dSettings").close();pinShow(pinRec()?"old":"set")};
+$("#pinLock").onclick=()=>{$("#dSettings").close();lockApp()};
+document.addEventListener("visibilitychange",()=>{
+  if(document.hidden){pinHiddenAt=Date.now();return}
+  if(!memOnly&&!document.documentElement.classList.contains("locked")&&pinHiddenAt&&Date.now()-pinHiddenAt>RELOCK_MS) lockApp();
+});
+if(memOnly||!window.crypto||!crypto.subtle) document.documentElement.classList.remove("locked"); else lockApp();
 </script>
 </body></html>
